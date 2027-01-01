@@ -24,7 +24,7 @@ import sys
 
 KIT = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(KIT)
-RUSSIAN_TOOLS = os.path.join(REPO, 'инструменты')
+TOOLS = os.path.join(REPO, 'tools')
 
 
 def half(name, lang):
@@ -52,19 +52,17 @@ def plan(lang):
             out.append((rel, src))
             if rel.startswith('.claude/skills/'):
                 out.append((rel.replace('.claude', '.agents', 1), src))         # the same skills for Codex and Antigravity
-    if ru:
-        out.append((f'{repairs}/_ШАБЛОН.md', os.path.join(REPO, 'ремонты', '_ШАБЛОН.md')))
     rules = half('AGENTS.md', lang)
     points = half('docs/FIRST_POINT.md', lang)
     for a, b in ((r'\[docs/MISTAKES\.md\]\([^)]*\)', 'https://github.com/Rom1ko315/viberepair-public/blob/main/docs/MISTAKES.md'),
                  (r'\[docs/FIRST_POINT\.md\]\([^)]*\)', f"`{'МАРШРУТЫ.md' if ru else 'FIRST_POINT.md'}`"),
-                 (r'`инструменты/', f'`{tools}/'), (r'`kit/templates/en/repairs/_TEMPLATE\.md`', f'`{repairs}/_TEMPLATE.md`')):
+                 (r'`tools/', f'`{tools}/'), (r'`kit/templates/ru/ремонты/_ШАБЛОН\.md`', f'`{repairs}/_ШАБЛОН.md`'), (r'`kit/templates/en/repairs/_TEMPLATE\.md`', f'`{repairs}/_TEMPLATE.md`')):
         rules = re.sub(a, b, rules)
     if not ru:
-        rules = re.sub(r' \(in Russian: `ремонты/_ШАБЛОН\.md`[^)]*\)', '', rules)
+        rules = re.sub(r' \(in Russian: [^)]*\)', '', rules)
     # the parts about this repository itself are not needed inside a workshop
     rules = re.sub(r'\*\*(?:Asked to set up a workshop|Просят поднять такую же)[^\n]*\n+', '', rules)
-    rules = re.sub(r'\n## (?:The scripts speak Russian|Скрипты на русском)\n.*?(?=\n## |\Z)', '\n', rules, flags=re.S)
+    rules = re.sub(r'\n## (?:The language of the scripts|Язык скриптов)\n.*?(?=\n## |\Z)', '\n', rules, flags=re.S)
     out.append(('RULES.md' if not ru else 'ПРАВИЛА.md', rules.strip() + '\n'))
     out.append(('FIRST_POINT.md' if not ru else 'МАРШРУТЫ.md', points.strip() + '\n'))
     out.append(('RESEARCH.md' if not ru else 'ИССЛЕДОВАНИЯ.md', half('docs/RESEARCH.md', lang).strip() + '\n'))
@@ -72,9 +70,9 @@ def plan(lang):
     out.append(('data/measurements.csv', os.path.join(REPO, 'docs', 'measurements.csv')))
     for f in ('workshop.py', 'guard.py'):
         out.append((f'{tools}/{f}', os.path.join(KIT, 'tools', f)))
-    for f in sorted(os.listdir(RUSSIAN_TOOLS)):
-        if f.endswith('.py') and (ru or f not in ('запись.py', 'проверка_записи_и_куска.py')):
-            out.append((f'{tools}/{f}', os.path.join(RUSSIAN_TOOLS, f)))
+    for f in sorted(os.listdir(TOOLS)):
+        if f.endswith('.py'):
+            out.append((f'{tools}/{f}', os.path.join(TOOLS, f)))
     out.append(('LICENSE-viberepair', os.path.join(REPO, 'LICENSE')))
     return out, {'repairs': repairs, 'knowledge': knowledge, 'tools': tools}
 

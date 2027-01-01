@@ -18,3 +18,4 @@ __pycache__/
 *.rom
 *.fd
 *.привязка.json
+*.fit.json

@@ -1,0 +1,46 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: ${{ matrix.os }}, Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: windows-latest, python: '3.10'}
+          - {os: windows-latest, python: '3.14'}
+          - {os: ubuntu-latest, python: '3.13'}
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --quiet numpy pillow pypdf
+      - name: Poppler and a font
+        if: runner.os == 'Linux'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils fonts-dejavu-core
+      - name: The kit, both workshops set up from scratch
+        run: python -I -X utf8 kit/tests/test_kit.py
+      - name: Tools, messages in English
+        env: {VIBEREPAIR_LANG: en}
+        run: python -I -X utf8 tools/test_all.py
+      - name: Tools, messages in Russian
+        env: {VIBEREPAIR_LANG: ru}
+        run: python -I -X utf8 tools/test_all.py

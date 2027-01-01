@@ -42,7 +42,7 @@ The last line is the most useful one. Nearly all the expensive mistakes were cau
 
 **At a dead end.** Three theories about one spot have failed: we do not invent a fourth. We go back to the start: is it the right revision, is it the right schematic, did we understand the symptom?
 
-**When a number is strange.** 3.2 V instead of 19 is not "a bit low". Such a number comes from somewhere, and often it can be calculated: which fault gives exactly this much? There is [a script](../инструменты/README.md#en) for that.
+**When a number is strange.** 3.2 V instead of 19 is not "a bit low". Such a number comes from somewhere, and often it can be calculated: which fault gives exactly this much? There is [a script](../tools/README.md#en) for that.
 
 ## Showing a point
 
@@ -158,7 +158,7 @@ Some of these bans are not only in the rules but also in a script that stops the
 
 **Когда тупик.** Три версии про одно место не подтвердились — четвёртую не придумываем. Возвращаемся в начало: та ли ревизия, та ли схема, правильно ли понят сам симптом.
 
-**Когда число странное.** 3,2 В вместо 19 — это не «просело». Такое число откуда-то берётся, и часто его можно посчитать: какая поломка даёт именно столько. На это есть [скрипт](../инструменты/README.md#ru).
+**Когда число странное.** 3,2 В вместо 19 — это не «просело». Такое число откуда-то берётся, и часто его можно посчитать: какая поломка даёт именно столько. На это есть [скрипт](../tools/README.md#ru).
 
 ## Как показать точку
 

@@ -579,7 +579,7 @@ def doctor():
     if not on:
         later.append(t('защита', 'guard'))
     line(bool(on), t('защита записана в настройки: ', 'the guard is in the settings of: ') + ', '.join(on), t('не включена', 'not switched on'))
-    print('    ' + t('борда.py нужна программа NexusBV с её MCP-сервером (переменная NEXUSBV_MCP); без неё место детали даёт борда_файл.py', 'борда.py needs the program NexusBV with its MCP server (variable NEXUSBV_MCP); without it борда_файл.py gives the place of a part'))
+    print('    ' + t('board.py нужна программа NexusBV с её MCP-сервером (переменная NEXUSBV_MCP); без неё место детали даёт board_file.py', 'board.py needs the program NexusBV with its MCP server (variable NEXUSBV_MCP); without it board_file.py gives the place of a part'))
     print(t(f'не хватает: {bad}', f'missing: {bad}') + (t('; ещё не настроено: ', '; not set up yet: ') + ', '.join(later) if later else ''))
     return 0
 

@@ -10,20 +10,20 @@ This folder is private: it holds schematics, dumps and notes about other people'
 | When | What |
 |---|---|
 | a laptop comes in | `workshop.py search complaint and model`, then `workshop.py new "model" "complaint"` (with the quotes), then its line in `FIRST_POINT.md` and the first question from it |
-| a measuring point is needed | the schematic and the board file of **this** revision; `борда_файл.py` reads `.cad` and `.brd`, `борда.py` needs NexusBV; then `точка_на_фото.py` |
+| a measuring point is needed | the schematic and the board file of **this** revision; `board_file.py` reads `.cad` and `.brd`, `board.py` needs NexusBV; then `point_on_photo.py` |
 | a sheet of a schematic is needed | `workshop.py sheets find CODE`, a new schematic: `sheets add FILE.pdf`; signal names: `workshop.py signals FILE.pdf` |
-| a strange voltage on a circuit you have the schematic of | `расчёт_узла.py`: which fault gives exactly this number |
-| a dump arrived or was read | `сверка_дампов.py`, `дамп_структура.py`; register it at once: `workshop.py dumps add` |
+| a strange voltage on a circuit you have the schematic of | `circuit_faults.py`: which fault gives exactly this number |
+| a dump arrived or was read | `compare_dumps.py`, `dump_structure.py`; register it at once: `workshop.py dumps add` |
 | a bench supply, writing a chip, erasing an SSD, first power-up after a spill, work on a battery, replacing a power transistor or a chip | the `fresh-check` skill before the step |
 | the board is out of reach for hours, there is a schematic, the circuit is known | offer the `node-study` skill |
 | your own records did not answer after the first measurements | offer the `recon` skill |
 | a new subject has to be learned | `RESEARCH.md`; the result goes to `knowledge/` as a card from the template |
 | work goes to a helper | `HELPERS.md` |
+| the repairer gives a number | `record.py`: add it to the repair record at once |
 | what has been seen on real boards | `FIELD_NOTES.md` and `data/measurements.csv`: other people's boards, a hint and not a norm |
 | the end of the work | finish the record, `workshop.py check`, a line in `JOURNAL.md`, `workshop.py backup`, commit |
 
-The scripts are in `tools/`, run them as `python -I -X utf8 tools/NAME.py`. Some have Russian names and messages: see "The scripts speak Russian" in the
-[AGENTS.md of the public repository](https://github.com/Rom1ko315/viberepair-public/blob/main/AGENTS.md#en); translate them if the repairer wants.
+The scripts are in `tools/`, run them as `python -I -X utf8 tools/NAME.py`. They answer in the language of this workshop.
 
 ## Safety rails
 

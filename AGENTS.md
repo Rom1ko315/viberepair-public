@@ -20,7 +20,7 @@ These rules grew out of real mistakes: [docs/MISTAKES.md](docs/MISTAKES.md#en). 
 
 ## The repair
 
-1. Search your own records by the model and the complaint: has this happened before? Then start a record at once from `kit/templates/en/repairs/_TEMPLATE.md` (in Russian: `ремонты/_ШАБЛОН.md`, the script `запись.py` adds measurements to it).
+1. Search your own records by the model and the complaint: has this happened before? Then start a record at once from `kit/templates/en/repairs/_TEMPLATE.md` (in Russian: `kit/templates/ru/ремонты/_ШАБЛОН.md`); `tools/record.py` adds measurements to it.
 2. Ask, one question at a time, and the first one from the line of the table in [docs/FIRST_POINT.md](docs/FIRST_POINT.md#en): round socket or Type-C, the board code, what has been measured, the history of the board. Do not hold up the first safe measurement because of the rest.
 3. Take the schematic and the board file of this very board and revision. If they do not match, say so. None at all: go by the markings on the chips and their datasheets, name the points by purpose, ask for a photo, and say that the place is not confirmed.
 4. The first point: see [docs/FIRST_POINT.md](docs/FIRST_POINT.md#en). If the power input is broken, the board was not flooded and the main line is not shorted, first suggest starting from the battery.
@@ -34,8 +34,8 @@ These rules grew out of real mistakes: [docs/MISTAKES.md](docs/MISTAKES.md#en). 
 
 ## Showing a point
 
-- Check in the board file that the part exists and the net is right: `инструменты/борда_файл.py` reads `.cad`, `.brd` and some others by itself, `инструменты/борда.py` needs the program NexusBV.
-- Show it in both places: highlight it in the boardview program if there is one, and mark it on a photo of the real board (`инструменты/точка_на_фото.py`). Look at the picture yourself, and only then send it. The repairer goes by both.
+- Check in the board file that the part exists and the net is right: `tools/board_file.py` reads `.cad`, `.brd` and some others by itself, `tools/board.py` needs the program NexusBV.
+- Show it in both places: highlight it in the boardview program if there is one, and mark it on a photo of the real board (`tools/point_on_photo.py`). Look at the picture yourself, and only then send it. The repairer goes by both.
 - A drawing of a similar board is only a hint. Do not describe the place of a small part in words from it.
 
 ## Before a dangerous step
@@ -52,7 +52,7 @@ Do not switch on a flooded board until it has been inspected, washed, dried and 
 ## Dumps and flashing
 
 - Find out the exact chip and its voltage before connecting the programmer. Usually 3.3 or 1.8 V; the datasheet decides.
-- Read it twice and compare: `инструменты/сверка_дампов.py`.
+- Read it twice and compare: `tools/compare_dumps.py`.
 - Do not change the original. Edit a copy by a plan written in advance, then compare with the plan.
 - Identify someone else's file by its contents, not by its name.
 - Ask whether the owner has the BitLocker recovery key. Never ask them to paste it into the chat.
@@ -71,18 +71,11 @@ Do not switch on a flooded board until it has been inspected, washed, dried and 
 
 If it is not in the files, it did not happen. Numbers go into the record at once. At the end of the work, a line in the journal: what was done, what was decided, what is left.
 
-## The scripts speak Russian
+## The language of the scripts
 
-The scripts in `инструменты/` have Russian names, commands, messages and comments. `kit/` is in English. Cyrillic in paths and commands is a nuisance on many keyboards and breaks in some consoles, so **if your repairer works in English, offer to translate them.** After a yes:
+Names, commands and code are in English. Messages come in English or Russian: the variable `VIBEREPAIR_LANG` (`en` or `ru`) decides, then the language of the workshop, then the language of Windows. Another language is needed: translate the messages in the `t('…', '…')` calls of the copy in the workshop folder, leave numbers, formats and the order of checks alone, and run the matching test afterwards.
 
-1. Work on the copies in the workshop folder, one script at a time, and keep the originals until the checks pass.
-2. Rename the files first. They import each other, so change the imports in the same step: `борда_файл` → `board_file`, `борда` → `board`, `кусок` → `cutout`, `точка_на_фото` → `point_on_photo`, `сверка_дампов` → `compare_dumps`, `дамп_структура` → `dump_structure`, `расчёт_узла` → `circuit_faults`, `анализатор` → `analyser`.
-3. Then the commands and options, then the messages and the comment at the top, which is the manual. Names inside the code can stay as they are.
-4. Do not change numbers, formats and the order of checks: this is a translation, not a rewrite.
-5. Translate the matching check together with its script and run it. `расчёт_узла.py проверка` must end with `не так: 0`, `проверка_точки_на_фото.py` with `ошибок 0`, in whatever language you gave them.
-6. Update the names in `CLAUDE.md` and `RULES.md` of the workshop.
-
-Until then run them as `python -I -X utf8 ...`. If the console shows garbage, `chcp 65001` or writing the output to a file helps.
+Run them as `python -I -X utf8 ...`. If the console shows garbage instead of Russian, `chcp 65001` or writing the output to a file helps.
 
 ---
 
@@ -107,7 +100,7 @@ Until then run them as `python -I -X utf8 ...`. If the console shows garbage, `c
 
 ## Ремонт
 
-1. Поискать в своих записях модель и жалобу: было ли такое. Потом сразу завести запись по `ремонты/_ШАБЛОН.md`; замеры в неё дописывает `инструменты/запись.py`.
+1. Поискать в своих записях модель и жалобу: было ли такое. Потом сразу завести запись по `kit/templates/ru/ремонты/_ШАБЛОН.md`; замеры в неё дописывает `tools/record.py`.
 2. Спрашивать по одному вопросу, первым — вопрос из строки таблицы в [docs/FIRST_POINT.md](docs/FIRST_POINT.md#ru): круглый разъём или Type-C, код платы, что мерили, история платы. Первый безопасный замер из-за остальных вопросов не откладывать.
 3. Взять схему и чертёж именно этой платы и ревизии. Не сошлось — сказать. Нет совсем — идти по маркировкам микросхем и их даташитам, точки называть по назначению, попросить фото и говорить, что место не подтверждено.
 4. Первая точка — по [docs/FIRST_POINT.md](docs/FIRST_POINT.md#ru). Сломан вход питания, плату не заливали и на силовой шине нет замыкания — сначала предложить запуск от батареи.
@@ -121,8 +114,8 @@ Until then run them as `python -I -X utf8 ...`. If the console shows garbage, `c
 
 ## Показ точки
 
-- Сверить по чертежу, что деталь есть и цепь та: `инструменты/борда_файл.py` сам читает `.cad`, `.brd` и ещё несколько видов, `инструменты/борда.py` нужна программа NexusBV.
-- Показать в двух местах: подсветить в программе с чертежом платы, если она есть, и отметить на фото настоящей платы (`инструменты/точка_на_фото.py`). Картинку посмотреть самому и только потом отправить. Мастер ориентируется по обоим.
+- Сверить по чертежу, что деталь есть и цепь та: `tools/board_file.py` сам читает `.cad`, `.brd` и ещё несколько видов, `tools/board.py` нужна программа NexusBV.
+- Показать в двух местах: подсветить в программе с чертежом платы, если она есть, и отметить на фото настоящей платы (`tools/point_on_photo.py`). Картинку посмотреть самому и только потом отправить. Мастер ориентируется по обоим.
 - Чертёж похожей платы — только подсказка. Место мелкой детали по нему словами не называть.
 
 ## Перед опасным шагом
@@ -139,7 +132,7 @@ Until then run them as `python -I -X utf8 ...`. If the console shows garbage, `c
 ## Дампы и прошивка
 
 - До подключения программатора узнать точную микросхему и её напряжение. Обычно 3,3 или 1,8 В, решает даташит.
-- Прочитать дважды и сравнить: `инструменты/сверка_дампов.py`.
+- Прочитать дважды и сравнить: `tools/compare_dumps.py`.
 - Исходник не менять. Править копию по заранее записанному плану, потом сверить с ним.
 - Чужой файл опознать по содержимому, а не по имени.
 - Спросить, есть ли у владельца ноутбука ключ восстановления BitLocker. Присылать его в чат не просить.
@@ -158,15 +151,9 @@ Until then run them as `python -I -X utf8 ...`. If the console shows garbage, `c
 
 Чего нет в файлах, того не было. Числа — в запись сразу. В конце работы — строка в журнал: что сделали, что решили, что осталось.
 
-## Скрипты на русском
+## Язык скриптов
 
-У скриптов в `инструменты/` русские имена, команды, сообщения и комментарии, а `kit/` на английском. Кириллица в путях и командах неудобна на многих клавиатурах и ломается в части консолей, поэтому **если мастер работает на английском, предложи их перевести.** После «да»:
+Имена, команды и код на английском. Сообщения бывают на английском и на русском: решает переменная `VIBEREPAIR_LANG` (`en` или `ru`), потом язык мастерской, потом язык Windows. Прежние русские команды и ключи тоже принимаются. Нужен другой язык — перевести сообщения в вызовах `t('…', '…')` у копии в папке мастерской, числа, форматы и порядок проверок не трогать, потом запустить подходящий тест.
 
-1. Работай с копиями в папке мастерской, по одному скрипту, оригиналы держи, пока проверки не пройдут.
-2. Сначала переименуй файлы. Они импортируют друг друга, поэтому импорты меняй тем же шагом: `борда_файл` → `board_file`, `борда` → `board`, `кусок` → `cutout`, `точка_на_фото` → `point_on_photo`, `сверка_дампов` → `compare_dumps`, `дамп_структура` → `dump_structure`, `расчёт_узла` → `circuit_faults`, `анализатор` → `analyser`.
-3. Потом команды и ключи, потом сообщения и комментарий в начале файла: это инструкция. Имена внутри кода можно не трогать.
-4. Числа, форматы и порядок проверок не менять: это перевод, а не переделка.
-5. Проверку переводи вместе с её скриптом и запускай. `расчёт_узла.py проверка` кончается на `не так: 0`, `проверка_точки_на_фото.py` на `ошибок 0`, на каком бы языке это теперь ни было.
-6. Поправь имена в `CLAUDE.md` и `RULES.md` мастерской.
+Запускать так: `python -I -X utf8 ...`. Если консоль вместо русского показывает мусор, помогает `chcp 65001` или запись вывода в файл.
 
-До перевода запускать как `python -I -X utf8 ...`. Консоль показывает мусор — помогает `chcp 65001` или вывод в файл.

@@ -29,7 +29,7 @@ And there are donors on the shelves. What was taken from which, we deliberately 
 
 **About the Type-C meter.** An unknown port is first inspected and checked for a short to ground without power, and only then switched on through the meter. A couple of times a socket with a short inside began to smoke together with the plug. The meter shows what is going on, but it does not limit the current and will not save the port. We trust its volts, not its amps.
 
-**About the analyser.** It did not get along with the usual program, so we had to write [our own recorder](../инструменты/README.md#en). On its very first working board it heard the whole conversation between the embedded controller and the charger. On ours the black wire, by the way, is not ground: check the pinout of yours before connecting it.
+**About the analyser.** It did not get along with the usual program, so we had to write [our own recorder](../tools/README.md#en). On its very first working board it heard the whole conversation between the embedded controller and the charger. On ours the black wire, by the way, is not ground: check the pinout of yours before connecting it.
 
 ## The repairer's tricks
 
@@ -91,7 +91,7 @@ Working words of Russian-speaking repairers, nothing personal:
 
 **Про измеритель Type-C.** Неизвестный порт сначала осматриваем и прозваниваем на землю без питания, и только потом включаем через измеритель. Пару раз разъём с замыканием внутри начинал дымить вместе со штекером. Приборчик показывает, что происходит, но ток не ограничивает и порт не спасёт. Напряжению на нём верим, току нет.
 
-**Про анализатор.** С обычной программой он не подружился, пришлось написать [свою запись](../инструменты/README.md#ru). Зато на первой же живой плате услышал весь разговор мультиконтроллера с зарядником. Чёрный провод у нашего, кстати, не земля: распиновку своего проверьте до подключения.
+**Про анализатор.** С обычной программой он не подружился, пришлось написать [свою запись](../tools/README.md#ru). Зато на первой же живой плате услышал весь разговор мультиконтроллера с зарядником. Чёрный провод у нашего, кстати, не земля: распиновку своего проверьте до подключения.
 
 ## Приёмы мастера
 

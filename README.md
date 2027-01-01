@@ -65,7 +65,7 @@ The details, with the rules and the reasons: **[How a repair goes](docs/HOW_WE_W
 | **[How a repair goes](docs/HOW_WE_WORK.md#en)** | the order of work, showing a point, helpers, memory between chats |
 | **[Complaint and first point](docs/FIRST_POINT.md#en)** | where to begin with common faults |
 | **[The workshop](docs/WORKSHOP.md#en)** | what we work with, what comes in, shop talk |
-| **[Tools](инструменты/README.md#en)** | comparing dumps, a point on a photo, circuit calculation, logic analyser recording |
+| **[Tools](tools/README.md#en)** | comparing dumps, a point on a photo, circuit calculation, logic analyser recording |
 | **[AGENTS.md](AGENTS.md#en)** | rules for your own agent, if you want to work like this |
 | **[Repair record template](kit/templates/en/repairs/_TEMPLATE.md)** | a blank form |
 | **[Set up the same workshop](docs/SETUP.md#en)** | your agent installs everything: rules, search, skills, hooks, backup |
@@ -112,7 +112,7 @@ There is no server and no program. It is a folder of text files and an agent tha
 
 What it does and what is not included: **[Set up the same workshop](docs/SETUP.md#en)**. Then change the rules to suit you: ours grew out of our mistakes, you will have your own.
 
-Some of the scripts speak Russian. [The list](инструменты/README.md#en) explains each one, and your agent knows [how to translate them](AGENTS.md#the-scripts-speak-russian).
+The scripts speak English and Russian: [the list](tools/README.md#en) explains each one.
 
 <a id="note-en"></a>
 
@@ -195,9 +195,9 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 | **[Как идёт ремонт](docs/HOW_WE_WORK.md#ru)** | порядок работы, показ точек, помощники, память между чатами |
 | **[Жалоба и первая точка](docs/FIRST_POINT.md#ru)** | с чего начинать при частых поломках |
 | **[Мастерская](docs/WORKSHOP.md#ru)** | чем работаем, что приходит, рабочий лексикон |
-| **[Инструменты](инструменты/README.md#ru)** | сверка дампов, точка на фото, расчёт узла, запись с анализатора |
+| **[Инструменты](tools/README.md#ru)** | сверка дампов, точка на фото, расчёт узла, запись с анализатора |
 | **[AGENTS.md](AGENTS.md#ru)** | правила для вашего агента, если захотите так же |
-| **[Шаблон записи](ремонты/_ШАБЛОН.md)** | чистый бланк ремонта |
+| **[Шаблон записи](kit/templates/ru/ремонты/_ШАБЛОН.md)** | чистый бланк ремонта |
 | **[Поднять такую же мастерскую](docs/SETUP.md#ru)** | ваш агент поставит всё сам: правила, поиск, скилы, хуки, копию |
 | **[Оборудование и софт](docs/GEAR.md#ru)** | что нужно у стола и что нужно агенту |
 | **[Заметки с ремонтов](docs/FIELD_NOTES.md#ru)** | чему научили живые платы, с таблицей замеров |
