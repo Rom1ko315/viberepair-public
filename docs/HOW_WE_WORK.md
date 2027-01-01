@@ -57,7 +57,7 @@ This is where we made the most mistakes, so the order is detailed.
 
 **Where the precision comes from.** The photo is matched to the drawing by holes and large chips. The repairer suggested checking the scale by small parts of known size next to the point as well: the error fell from 0.79 to 0.13 mm. For a part half a millimetre long that is the difference between "this one" and "the one beside it".
 
-![A board drawing laid over a photo of a flooded board](images/t14s_corrosion.jpg)
+![A board drawing laid over a photo of a flooded board](images/t14s_corrosion.webp)
 
 *ThinkPad T14s after a spill. The drawing is laid over the photo, so you can see which parts are under the corrosion.*
 
@@ -173,7 +173,7 @@ Some of these bans are not only in the rules but also in a script that stops the
 
 **Откуда точность.** Фото привязывают к чертежу по отверстиям и крупным микросхемам. Мастер подсказал сверять масштаб ещё и по мелочи известного размера рядом с точкой: ошибка упала с 0,79 до 0,13 мм. Для детали в полмиллиметра это разница между «она» и «соседняя».
 
-![Чертёж, наложенный на фото залитой платы](images/t14s_corrosion.jpg)
+![Чертёж, наложенный на фото залитой платы](images/t14s_corrosion.webp)
 
 *ThinkPad T14s после залития. Чертёж наложен на фото, и видно, какие детали под налётом.*
 

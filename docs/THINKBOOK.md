@@ -63,7 +63,7 @@ The real U16 came off. Megohms on CC1.
 
 ### 20:06. The green board lies
 
-![A green measuring board plugged into the laptop's connector](images/thinkbook_green_board.jpg)
+![A green measuring board plugged into the laptop's connector](images/thinkbook_green_board.webp)
 
 To avoid poking a probe into a live socket, the repairer has a small pass-through board with labelled holes. New, never checked before. According to its labels, CC1 did not reach the connector. The agent advised resoldering, and the repairer resoldered both connectors completely. Then, according to the same labels, CC1 "connected" to the supply, and the agent solemnly announced the cause.
 
@@ -181,7 +181,7 @@ Gemini rated the difficulty 6 out of 10, Claude 7. For someone whose main job ha
 
 ### 20:06. Зелёная плата врёт
 
-![Зелёная плата для замеров, вставленная в разъём ноутбука](images/thinkbook_green_board.jpg)
+![Зелёная плата для замеров, вставленная в разъём ноутбука](images/thinkbook_green_board.webp)
 
 Чтобы не лазить щупом в гнездо под напряжением, у мастера есть проходная платка с подписанными дырками. Новая, ещё ни разу не проверенная. По её надписям выходило, что CC1 не доходит до разъёма. Агент посоветовал пропаять, мастер перепаял разъёмы целиком. Потом по тем же надписям CC1 «зазвонилась» на питание, и агент торжественно назвал причину.
 

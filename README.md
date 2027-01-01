@@ -19,7 +19,7 @@ The agent solders nothing and cannot look through the microscope. It gets schema
 >
 > ⚠️ **This is not a manual for your laptop.** A board carries 19–20 volts, a lithium battery and a chip that is easy to ruin. See [what you should know](#note-en)
 
-![ThinkBook board: the broken Wi-Fi connector is removed, screwdriver scratches next to it](docs/images/thinkbook_screwdriver.jpg)
+![ThinkBook board: the broken Wi-Fi connector is removed, screwdriver scratches next to it](docs/images/thinkbook_screwdriver.webp)
 
 *They come in like this too, and not rarely. The Wi-Fi connector is broken, small parts are missing next to it, and the screwdriver left its marks. Later the Wi-Fi saw networks again.*
 
@@ -49,7 +49,7 @@ Not "describe the symptom, get the answer", but a conversation, one measurement 
 
 The agent shows the point in two places at once: highlighted in the boardview program and marked right on a photo of the board. The repairer looks at both and goes by both. The boardview shows the part, the pin and where the net goes; the photo shows what it looks like on the real board. Of everything we tried, this pair turned out to be the most convenient.
 
-![A measuring point marked on a photo of the board](docs/images/xps13_point_on_photo_en.jpg)
+![A measuring point marked on a photo of the board](docs/images/xps13_point_on_photo_en.webp)
 
 *Dell XPS 13. There were 2.8 volts here instead of 5: the charger chip could not make its own supply.*
 
@@ -149,7 +149,7 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 >
 > ⚠️ **Это не инструкция к вашему ноутбуку.** На плате бывает 19–20 вольт, литиевая батарея и чип, который легко испортить. См. [что важно знать](#note-ru)
 
-![Плата ThinkBook: снят сломанный разъём Wi-Fi, рядом царапины от отвёртки](docs/images/thinkbook_screwdriver.jpg)
+![Плата ThinkBook: снят сломанный разъём Wi-Fi, рядом царапины от отвёртки](docs/images/thinkbook_screwdriver.webp)
 
 *Так тоже приходит, и нередко. Разъём Wi-Fi сломан, рядом пустые места, где стояла мелочь, и следы отвёртки. Потом Wi-Fi снова увидел сети.*
 
@@ -179,7 +179,7 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 
 Точку агент показывает сразу в двух местах: подсвечивает на борде, в программе с чертежом платы, и отмечает прямо на фото. Мастер смотрит на оба и ориентируется по обоим. На борде видно деталь, вывод и куда идёт цепь, на фото — как это выглядит на настоящей плате. Такая пара оказалась удобнее всего остального.
 
-![Точка замера, отмеченная на фото платы](docs/images/xps13_point_on_photo.jpg)
+![Точка замера, отмеченная на фото платы](docs/images/xps13_point_on_photo.webp)
 
 *Dell XPS 13. Здесь вместо 5 вольт было 2,8: микросхема зарядника сама себе не делала питание.*
 

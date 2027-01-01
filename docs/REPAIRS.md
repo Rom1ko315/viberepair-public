@@ -85,7 +85,7 @@ The repairer tried what was at hand. The ones from ThinkPads did not fit. The on
 - **No backlight,** because the chip that feeds it was missing. Most likely the repairer had taken it off at some point. One was moved over from the first board.
 - **The SSD connector.** The agent labelled every contact on the photo: which are essential, which only add speed, which need not be done at all.
 
-![M.2 connector contacts labelled right on the photo of the board](images/xps13_m2_contacts_en.jpg)
+![M.2 connector contacts labelled right on the photo of the board](images/xps13_m2_contacts_en.webp)
 
 *Red: essential. Green: power and ground. Orange: speed only. Grey: what we thought we could leave unrepaired on this particular board. Contact 69 is a note to ourselves too: it must not be shorted to ground, or the board takes the disk for a SATA one.*
 
@@ -109,13 +109,19 @@ The torn-off SSD connector and the power trace were only mentioned the next day:
 
 ### BOE panel from a Dell: an inductor that looked perfect
 
-**1 January.** A Dell on an LA-L246P board, no backlight. The agent found the backlight fuse in the schematic, the repairer checked it, and it was fine. While the agent was walking through the motherboard, the repairer looked at the panel itself. On its own narrow circuit board a capacitor was cracked and shorted. The laptop had nothing to do with it.
+**1 January.** A Dell on an LA-L246P board, no backlight. The repairer did a binary search in hardware.
+
+First the backlight fuse on the motherboard. It is the likeliest thing to blow, and it can be checked without opening the display, where you risk killing the panel as you take it out. The agent found it in the schematic, the repairer measured it: good.
+
+Then the system was cut in half. While the agent was still reading and searching, the repairer was already taking the display apart to try a test panel. The laptop turned out to be fine, the fault was in the panel. On the panel's own narrow circuit board a capacitor was cracked and shorted.
 
 The capacitor came off, a new fuse went in. Still dark. An HP EliteBook 840 G3 stood in for a panel tester.
 
-There is no schematic for a board like this, at least we did not find one. No datasheet for its driver chip either, a Raydium RM23011. What we had was the lettering on the board and the way such circuits are usually built: input, fuse, inductor, diode, output capacitors, LED strip.
+The repairer did not expect much from here on: "I thought that fixing the panel would be close to impossible, because there are usually no schematics for panel boards anywhere, and there are billions of revisions with different boards."
 
-![The backlight circuit on the panel's own board, with the parts labelled](images/panel_backlight_en.jpg)
+And indeed we found no schematic, and no datasheet for the driver chip, a Raydium RM23011. What we had was the lettering on the board and the way such circuits are usually built: input, fuse, inductor, diode, output capacitors, LED strip.
+
+![The backlight circuit on the panel's own board, with the parts labelled](images/panel_backlight_en.webp)
 
 *The photo was taken after the cracked capacitor had been removed. Two places are empty, and we did not write down which one it came from. The fuse in the photo is already the new one.*
 
@@ -135,7 +141,7 @@ The agent, by the way, had seen a crack: in the photo there is a slanting line a
 
 An inductor from a donor, and the backlight came on. Then two capacitors were soldered in with hot tweezers, right next to a ribbon that is glued to the glass. Now there are three.
 
-![Hot tweezers soldering capacitors next to the ribbon of the panel](images/panel_hot_tweezers.jpg)
+![Hot tweezers soldering capacitors next to the ribbon of the panel](images/panel_hot_tweezers.webp)
 
 "The panel is ok, everything works."
 
@@ -177,13 +183,13 @@ The repairer was in no hurry to fix it. First this board became our first live t
 
 **29–30 December.** The repairer's own laptop. Instead of the original fans, two from an office HP.
 
-![The original Dell plug and the HP plug with their wires labelled](images/xps15_wires_en.jpg)
+![The original Dell plug and the HP plug with their wires labelled](images/xps15_wires_en.webp)
 
 *The HP colours were worked out from a related model's schematic and not measured separately.*
 
 Dell has one connector for both fans, HP has one for each, and the wires come in a different order. The agent matched them by schematics and photos: which wires carry +5 V, ground, PWM and tach. The repairer spliced them into the original harness under heat-shrink.
 
-![HP fans in the original place in a Dell XPS 15](images/xps15_hp_fans.jpg)
+![HP fans in the original place in a Dell XPS 15](images/xps15_hp_fans.webp)
 
 Under load: "seems even better than it was from the factory". That is an impression, not a measurement, but it is the repairer's own laptop, and it is in use.
 
@@ -303,7 +309,7 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 - **Подсветки нет,** потому что нет самой микросхемы, которая её питает. Скорее всего, мастер сам её когда-то и снял. Переставили с первой платы.
 - **Разъём SSD.** Агент подписал на фото все контакты: какие обязательны, какие дают только скорость, какие можно не делать вообще.
 
-![Контакты разъёма M.2, подписанные прямо на фото платы](images/xps13_m2_contacts.jpg)
+![Контакты разъёма M.2, подписанные прямо на фото платы](images/xps13_m2_contacts.webp)
 
 *Серым отмечено то, что решили не восстанавливать на этой плате. Контакт 69 на землю замыкать нельзя: плата примет диск за SATA.*
 
@@ -327,13 +333,19 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 ### Матрица BOE от Dell: дроссель, идеальный на вид
 
-**1 января.** Dell на плате LA-L246P, нет подсветки. Агент нашёл по схеме предохранитель подсветки, мастер проверил: целый. Пока агент шёл по материнской плате, мастер посмотрел на саму матрицу. На её собственной узкой плате треснул конденсатор, и он был в замыкании. Ноутбук ни при чём.
+**1 января.** Dell на плате LA-L246P, нет подсветки. Мастер устроил хардварный бинарный поиск.
+
+Сначала предохранитель подсветки на материнской плате. Сгорает он чаще всего, а проверить его можно, не разбирая дисплей: при снятии матрицу недолго и убить. Агент нашёл его по схеме, мастер замерил: целый.
+
+Потом система поделена пополам. Пока агент думал и искал, мастер уже разбирал дисплейный модуль, чтобы подкинуть тестовую матрицу. Ноутбук ни при чём, дело в матрице. На её собственной узкой плате треснул конденсатор, и он был в замыкании.
 
 Конденсатор снят, предохранитель поставлен новый. Темно. Тестером матриц служил HP EliteBook 840 G3.
 
-Схемы на такую плату нет, во всяком случае мы не нашли. На её драйвер, Raydium RM23011, нет и даташита. Были только надписи на плате и то, как такие цепи обычно устроены: вход, предохранитель, дроссель, диод, выходные конденсаторы, линейка светодиодов.
+Мастер на многое уже не рассчитывал: «Я вообще думал, что починить матрицу будет около невозможным, потому что схем на платы матриц обычно нигде нет и там миллиарды ревизий, где разные платы».
 
-![Цепь подсветки на плате самой матрицы, детали подписаны](images/panel_backlight.jpg)
+Схему мы и правда не нашли. Даташита на драйвер, Raydium RM23011, тоже. Были только надписи на плате и то, как такие цепи обычно устроены: вход, предохранитель, дроссель, диод, выходные конденсаторы, линейка светодиодов.
+
+![Цепь подсветки на плате самой матрицы, детали подписаны](images/panel_backlight.webp)
 
 *Снято, когда треснутый конденсатор уже убрали. Пустых мест два, и на каком из них он стоял, мы не записали. Предохранитель на фото уже новый.*
 
@@ -353,7 +365,7 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Дроссель с донора — и подсветка появилась. Потом термопинцетом запаяны два конденсатора, рядом со шлейфом, который приклеен к стеклу. Теперь их три.
 
-![Термопинцет запаивает конденсаторы рядом со шлейфом матрицы](images/panel_hot_tweezers.jpg)
+![Термопинцет запаивает конденсаторы рядом со шлейфом матрицы](images/panel_hot_tweezers.webp)
 
 «Матрица ок, все работает».
 
@@ -395,13 +407,13 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 **29–30 декабря.** Личный ноутбук мастера. Вместо родных — два вентилятора от офисного HP.
 
-![Родная фишка Dell и фишка HP с подписанными проводами](images/xps15_wires.jpg)
+![Родная фишка Dell и фишка HP с подписанными проводами](images/xps15_wires.webp)
 
 *Цвета проводов HP выведены по схеме соседней модели, отдельно их не прозванивали.*
 
 У Dell один разъём на оба вентилятора, у HP по разъёму на каждый, и порядок проводов другой. Агент сопоставил их по схемам и фотографиям: где плюс, где земля, где управление, где обороты. Мастер срастил с родным жгутом в термоусадке.
 
-![Вентиляторы HP на родном месте в Dell XPS 15](images/xps15_hp_fans.jpg)
+![Вентиляторы HP на родном месте в Dell XPS 15](images/xps15_hp_fans.webp)
 
 Погонял под нагрузкой: «как будто даже лучше, чем с завода было». Это впечатление, а не замер, но ноутбук его собственный, и он им пользуется.
 

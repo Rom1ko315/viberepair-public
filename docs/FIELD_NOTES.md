@@ -149,6 +149,7 @@ Three starts in a row from the off state, adapter and battery connected, were ca
 ### 4.1. Proven by hand
 
 - **A working board next to the sick one.** "25 V there, 3.2 here" found the X409JA fault faster than any table. Measure both in the same state.
+- **Cut the system in half.** First what fails most often and can be checked without taking things apart, then a known good part in place of the suspect. No backlight: the fuse on the motherboard, then a test panel, and it is clear which half to dig in (Dell LA-L246P).
 - **Compare two identical lines.** CC1 at 74 Ω and CC2 in the megaohms: the second line is its own reference (LA-L931P).
 - **You took a part off and the number did not move: one continuity check** between the test point and the pad of the removed part. No beep means you removed the wrong one. It would have caught our U18/U16 mix-up: the same 3×3 mm package, placed almost as a mirror image, and only the pin count differs, 16 against 20.
 - **Let heat find it.** 3 V and 0.3 A into a port supply that read 9 Ω pointed at the bad chip. All the conditions apply together: you know the line's working voltage, you stay below it, the current is limited, there is no adapter and no battery; never into CC or a CPU rail.
@@ -436,6 +437,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 ### 4.1. Проверено руками
 
 - **Живая плата рядом.** «Там 25 В, здесь 3,2» нашло поломку X409JA быстрее любой таблицы. Мерить обе в одном состоянии.
+- **Поделить систему пополам.** Сначала то, что ломается чаще и проверяется без разборки, потом заведомо рабочий узел вместо подозреваемого. Нет подсветки: предохранитель на материнской плате, потом тестовая матрица, и ясно, в какой половине копать (Dell LA-L246P).
 - **Сравнить две одинаковые линии.** CC1 74 Ом и CC2 мегаомы: вторая линия сама служит нормой (LA-L931P).
 - **Сняли деталь, а число не изменилось — одна прозвонка:** точка замера и площадка снятой детали. Не звонится — сняли не ту. Так нашлась бы ошибка с U18 и U16: корпуса одинаковые, 3×3 мм, стоят почти зеркально, отличаются числом выводов, 16 и 20.
 - **Искать нагревом.** 3 В и 0,3 А в питание порта с 9 Ом показали виновную микросхему. Условия все сразу: рабочее напряжение линии известно, подаём ниже него, ток ограничен, адаптера и батареи нет; в CC и в питания процессора — никогда.
