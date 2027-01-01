@@ -135,7 +135,7 @@ Then one reading at a time:
 
 Before the new inductor went in, one more check: the driver's switch pin to ground. A short there could have burnt the new part as well. No short.
 
-The repairer about the inductor: "I would never in my life have thought of it, because from the outside it looks perfectly intact." And one more: "On my own I would hardly have fixed it. I found the capacitor and the fuse on the panel, but it would not have occurred to me to measure the inductor."
+The repairer about the inductor: "On my own I would hardly have fixed it. I found the capacitor and the fuse on the panel, but I would never have thought of the inductor: from the outside it looks perfectly intact."
 
 The agent, by the way, had seen a crack: in the photo there is a slanting line across the inductor. The repairer has a good, working one with exactly the same line, and it looks more like a glint of light. The part is tiny, and the agent was looking at close-ups taken at 2x or 5x zoom, where a glint easily passes for a crack. So the inductor was found by the reading, and the "crack" was the agent's imagination.
 
@@ -359,7 +359,7 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Перед новым дросселем — ещё одна проверка: вывод ключа драйвера на землю. Замыкание там могло сжечь и новую деталь. Замыкания нет.
 
-Мастер о дросселе: «Я бы никогда в жизни на этот дроссель не подумал, потому что внешне он выглядит идеально целым». И ещё: «Сам я бы её вряд ли починил: конденсатор нашёл и предохранитель на матрице нашёл, но дроссель промерить не догадался бы».
+Мастер о дросселе: «Сам я бы её вряд ли починил: конденсатор нашёл и предохранитель на матрице нашёл, а на дроссель никогда бы не подумал: внешне он выглядит идеально целым».
 
 Агент, кстати, разглядел на нём трещину: на фото через дроссель идёт косая линия. У мастера есть целый и рабочий, и на нём точно такая же линия, скорее отблеск света. Деталь крошечная, а агент смотрел на снимки вблизи, с зумом ×2 или ×5: там отблеск легко принять за трещину. Так что дроссель нашёл замер, а «трещину» агент придумал.
 
