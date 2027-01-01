@@ -15,7 +15,7 @@ It is not a program with a window. It is a folder that your agent knows how to w
 
 ## What you need
 
-- Windows 10 or 11. On macOS and Linux the scripts may run, but nobody has tried, and the guard refuses to switch on there.
+- Windows 10 or 11. On Linux the scripts pass their tests, but nobody has run a real workshop there, and macOS has not been tried at all. The guard understands only Windows paths and refuses to switch on anywhere else.
 - An agent that can read files and run commands. **We recommend Claude Code, the desktop app:** ours runs on it. In the repairer's experience its computer use (the agent sees the screen and works the mouse, for example to show a point in the boardview program) works flawlessly, the interface is close to flawless, and it gets along very well with Windows, with the computer and with the equipment connected to it.
 - Codex and Antigravity should do as well, and the kit has hooks for them, but we have not run the whole workshop there. The repairer's personal impression from trying them is that they are much weaker for this work. This is about the environment and the interface, not about the models.
 - Python 3.10 or newer, and git.
@@ -86,7 +86,7 @@ You are setting up a workshop for the person who sent you here. Work through the
 
 ## Что нужно
 
-- Windows 10 или 11. На macOS и Linux скрипты, может быть, и запустятся, но никто не пробовал, а защита там включаться отказывается.
+- Windows 10 или 11. На Linux скрипты проходят свои тесты, но настоящей мастерской там никто не поднимал, а на macOS не пробовали совсем. Защита понимает только пути Windows и в других системах включаться отказывается.
 - Агент, который умеет читать файлы и запускать команды. **Рекомендуем Claude Code, приложение для компьютера:** у нас всё работает на нём. По опыту мастера, управление компьютером (агент видит экран и сам водит мышью, например показывает точку в программе с чертежом платы) работает безупречно, интерфейс почти безупречный, и он очень хорошо ладит с Windows, самим компьютером и подключённым к нему оборудованием.
 - Codex и Antigravity тоже должны подойти, хуки для них в наборе есть, но всю мастерскую мы на них не проверяли. По личным ощущениям и пробам мастера, для такой работы они сильно хуже. Речь о среде и интерфейсе, а не о моделях.
 - Python 3.10 или новее и git.
