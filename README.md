@@ -47,7 +47,7 @@ Not "describe the symptom, get the answer", but a conversation, one measurement 
 4. The repairer measures and types the number. Sometimes a single word.
 5. The number decides what comes next.
 
-The agent marks the point right on a photo of the board. Of everything we tried, this turned out to be the most convenient.
+The agent shows the point in two places at once: highlighted in the boardview program and marked right on a photo of the board. The repairer looks at both and goes by both. The boardview shows the part, the pin and where the net goes; the photo shows what it looks like on the real board. Of everything we tried, this pair turned out to be the most convenient.
 
 ![A measuring point marked on a photo of the board](docs/images/xps13_point_on_photo_en.jpg)
 
@@ -177,7 +177,7 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 4. Мастер мерит и пишет число. Иногда одно слово.
 5. Число решает, что дальше.
 
-Точку агент отмечает прямо на фото платы. Мастеру это оказалось удобнее всего остального.
+Точку агент показывает сразу в двух местах: подсвечивает на борде, в программе с чертежом платы, и отмечает прямо на фото. Мастер смотрит на оба и ориентируется по обоим. На борде видно деталь, вывод и куда идёт цепь, на фото — как это выглядит на настоящей плате. Такая пара оказалась удобнее всего остального.
 
 ![Точка замера, отмеченная на фото платы](docs/images/xps13_point_on_photo.jpg)
 

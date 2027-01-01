@@ -53,7 +53,7 @@ This is where we made the most mistakes, so the order is detailed.
 - Mark the point **on a photo of the real board**.
 - Write: powered or not, the instrument, the mode, **both** probes, the neighbours, the expected value.
 
-**Why on a photo.** A board file is rectangles with numbers. The board in your hands is turned around, covered in flux and half of its labels are missing. On a photo it is harder to go wrong.
+**Why both.** The repairer goes by the two together. The boardview gives the part, the pin, the neighbours and the whole path of the net, but it is rectangles with numbers. The board in your hands is turned around, covered in flux and half of its labels are missing, and the photo ties the drawing to it. If the two disagree, stop and find out why before you measure.
 
 **Where the precision comes from.** The photo is matched to the drawing by holes and large chips. The repairer suggested checking the scale by small parts of known size next to the point as well: the error fell from 0.79 to 0.13 mm. For a part half a millimetre long that is the difference between "this one" and "the one beside it".
 
@@ -169,7 +169,7 @@ Some of these bans are not only in the rules but also in a script that stops the
 - Отметить точку **на фото настоящей платы**.
 - Написать: плата под питанием или нет, прибор, режим, **оба** щупа, кто рядом, сколько должно быть.
 
-**Почему на фото.** Чертёж платы — это прямоугольники с номерами. Плата в руках повёрнута, в флюсе и без половины надписей. На фото ошибиться труднее.
+**Зачем и борда, и фото.** Мастер ориентируется по обоим сразу. Борда, то есть чертёж платы, даёт деталь, вывод, соседей и весь путь цепи, но это прямоугольники с номерами. Плата в руках повёрнута, в флюсе и без половины надписей, и фото привязывает к ней чертёж. Не сошлись — остановиться и понять почему, до замера.
 
 **Откуда точность.** Фото привязывают к чертежу по отверстиям и крупным микросхемам. Мастер подсказал сверять масштаб ещё и по мелочи известного размера рядом с точкой: ошибка упала с 0,79 до 0,13 мм. Для детали в полмиллиметра это разница между «она» и «соседняя».
 

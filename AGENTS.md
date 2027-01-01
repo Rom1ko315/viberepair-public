@@ -35,7 +35,7 @@ These rules grew out of real mistakes: [docs/MISTAKES.md](docs/MISTAKES.md#en). 
 ## Showing a point
 
 - Check in the board file that the part exists and the net is right: `инструменты/борда_файл.py` reads `.cad`, `.brd` and some others by itself, `инструменты/борда.py` needs the program NexusBV.
-- Mark it on a photo of the real board (`инструменты/точка_на_фото.py`), look at the picture yourself, and only then send it.
+- Show it in both places: highlight it in the boardview program if there is one, and mark it on a photo of the real board (`инструменты/точка_на_фото.py`). Look at the picture yourself, and only then send it. The repairer goes by both.
 - A drawing of a similar board is only a hint. Do not describe the place of a small part in words from it.
 
 ## Before a dangerous step
@@ -122,7 +122,7 @@ Until then run them as `python -I -X utf8 ...`. If the console shows garbage, `c
 ## Показ точки
 
 - Сверить по чертежу, что деталь есть и цепь та: `инструменты/борда_файл.py` сам читает `.cad`, `.brd` и ещё несколько видов, `инструменты/борда.py` нужна программа NexusBV.
-- Отметить на фото настоящей платы (`инструменты/точка_на_фото.py`), посмотреть картинку самому и только потом отправить.
+- Показать в двух местах: подсветить в программе с чертежом платы, если она есть, и отметить на фото настоящей платы (`инструменты/точка_на_фото.py`). Картинку посмотреть самому и только потом отправить. Мастер ориентируется по обоим.
 - Чертёж похожей платы — только подсказка. Место мелкой детали по нему словами не называть.
 
 ## Перед опасным шагом
