@@ -17,7 +17,7 @@ Which question to begin with and where to put the probe first. A point is named 
 | ✔ Type-C: no 20 V, or works on one side only | does turning the plug over change anything; **does it start from the battery** (only if it was not flooded, and after the main line has been checked for a short) | look into the socket; without adapter and battery: VBUS to ground, CC1 and CC2 to ground, the two should be alike |
 | a voltage is missing at an inductor | are the neighbouring supplies there | without power: input ↔ inductor. A dead short here makes the high-side MOSFET the suspect, do not apply power. Then the output to ground; on a processor supply a few ohms can be normal |
 | no picture, backlight is on | what an external monitor shows | the external one is silent too: look at whether the board starts at all, not at the screen |
-| ✔ no backlight | can you see the picture with a flashlight | is the chip that feeds it in place; the backlight fuse, end to end, in ohms, without adapter and battery |
+| ✔ no backlight | can you see the picture with a flashlight | is the chip that feeds it in place; the backlight fuse, end to end, in ohms, without adapter and battery. If it is good, check the panel too: it may have a fuse of its own |
 | goes out at some angle of the lid | the same on an external monitor? | no probe needed: a flashlight at the moment it goes out |
 | ✔ the keyboard types the wrong things | has the keyboard, the chassis or the BIOS been changed | no probe needed: which model the firmware is for, and which one the keyboard is from |
 | ✔ no sound after flashing | whose file was flashed | the same |
@@ -51,7 +51,7 @@ Two things are cheaper than any measurement, and we kept forgetting them: **star
 | ✔ Type-C: нет 20 В или работает одной стороной | меняется ли от переворота вилки; **стартует ли от батареи** (только если не залита и силовая шина проверена на замыкание) | осмотр гнезда; без блока и батареи: VBUS на землю, CC1 и CC2 на землю, они должны быть похожи |
 | нет напряжения на дросселе | есть ли соседние питания | без питания: вход ↔ дроссель. Накоротко — подозревать верхний ключ, питание не подавать. Потом выход на землю; у питаний процессора единицы ом бывают нормой |
 | нет картинки, подсветка есть | что на внешнем мониторе | внешний тоже молчит — смотреть, стартует ли плата вообще, а не экран |
-| ✔ нет подсветки | видна ли картинка с фонариком | на месте ли микросхема, которая её питает; предохранитель подсветки, с конца на конец, в омах, без блока и батареи |
+| ✔ нет подсветки | видна ли картинка с фонариком | на месте ли микросхема, которая её питает; предохранитель подсветки, с конца на конец, в омах, без блока и батареи. Если он целый, проверить и матрицу: на ней бывает свой предохранитель |
 | гаснет от угла крышки | то же ли на внешнем мониторе | щуп не нужен: фонарик в момент, когда погасло |
 | ✔ клавиатура печатает не то | меняли ли клавиатуру, корпус, BIOS | щуп не нужен: для какой модели прошивка и от какой клавиатура |
 | ✔ нет звука после прошивки | чей файл шили | то же самое |

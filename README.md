@@ -11,9 +11,9 @@ The agent solders nothing and cannot look through the microscope. It gets schema
 
 > 🔧 **These are working notes, not a product.** Behind every page there are real boards: flooded, with connectors torn off, scratched with a screwdriver down to bare copper
 >
-> 📖 **Where to start → [all twenty repairs »](docs/REPAIRS.md#en)** or [one of them hour by hour »](docs/THINKBOOK.md#en)
+> 📖 **Where to start → [all twenty-one repairs »](docs/REPAIRS.md#en)** or [one of them hour by hour »](docs/THINKBOOK.md#en)
 >
-> 🧪 **Tested on:** twenty repairs. Fourteen solved, four in progress, two closed without a solution
+> 🧪 **Tested on:** twenty-one repairs. Fifteen solved, four in progress, two closed without a solution
 >
 > 🪚 **Yours may turn out differently.** This project grew around one repairer, their bench and the laptops that come to them, and we do not promise you the same result. You will have to fit it to yourself in any case. How well it goes depends on your experience, on your agent and, honestly, on luck. [How to set up the same »](docs/SETUP.md#en)
 >
@@ -59,7 +59,7 @@ The details, with the rules and the reasons: **[How a repair goes](docs/HOW_WE_W
 
 | | |
 |---|---|
-| **[Repairs](docs/REPAIRS.md#en)** | all twenty, with what worked and with what we never found out |
+| **[Repairs](docs/REPAIRS.md#en)** | all twenty-one, with what worked and with what we never found out |
 | **[Four hours with a ThinkBook](docs/THINKBOOK.md#en)** | one repair hour by hour, with the repairer's decisive guesses and the agent's mistakes |
 | **[The agent's mistakes](docs/MISTAKES.md#en)** | what each one cost and which rule grew out of it |
 | **[How a repair goes](docs/HOW_WE_WORK.md#en)** | the order of work, showing a point, helpers, memory between chats |
@@ -141,9 +141,9 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 
 > 🔧 **Это живые записи, а не продукт.** За всем стоят настоящие платы: залитые, с вырванными разъёмами, с царапинами от отвёртки до голой меди
 >
-> 📖 **С чего начать → [все двадцать ремонтов »](docs/REPAIRS.md#ru)** или [один из них по часам »](docs/THINKBOOK.md#ru)
+> 📖 **С чего начать → [все двадцать один ремонт »](docs/REPAIRS.md#ru)** или [один из них по часам »](docs/THINKBOOK.md#ru)
 >
-> 🧪 **Проверено на:** двадцати ремонтах. Четырнадцать решены, четыре в работе, два закрыты без решения
+> 🧪 **Проверено на:** двадцати одном ремонте. Пятнадцать решены, четыре в работе, два закрыты без решения
 >
 > 🪚 **У вас может выйти иначе.** Проект вырос вокруг одного мастера, его стола и тех ноутбуков, которые к нему приходят, и такого же результата мы не обещаем. Допиливать напильником под себя придётся в любом случае. Насколько хорошо получится, зависит от вашего опыта, от вашего агента и, честно говоря, от случая. [Как поднять такую же мастерскую »](docs/SETUP.md#ru)
 >
@@ -189,7 +189,7 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 
 | | |
 |---|---|
-| **[Ремонты](docs/REPAIRS.md#ru)** | все двадцать, с тем, что сработало, и с тем, чего мы так и не узнали |
+| **[Ремонты](docs/REPAIRS.md#ru)** | все двадцать один, с тем, что сработало, и с тем, чего мы так и не узнали |
 | **[Четыре часа с ThinkBook](docs/THINKBOOK.md#ru)** | один ремонт по часам, с решающими догадками мастера и ошибками агента |
 | **[Ошибки агента](docs/MISTAKES.md#ru)** | сколько стоила каждая и какое правило из неё выросло |
 | **[Как идёт ремонт](docs/HOW_WE_WORK.md#ru)** | порядок работы, показ точек, помощники, память между чатами |

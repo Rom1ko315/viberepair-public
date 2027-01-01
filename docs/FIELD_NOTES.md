@@ -9,7 +9,7 @@
 
 ## 1. What this file is and how far to trust it
 
-Only what we learned from real boards is here: the repairer measured, soldered and powered things up, the agent took notes and checked them against the schematic. Nothing comes from books or from other people's tables. It covers 14 October to 31 December 2026.
+Only what we learned from real boards is here: the repairer measured, soldered and powered things up, the agent took notes and checked them against the schematic. Nothing comes from books or from other people's tables. It covers 14 October 2026 to 1 January 2027.
 
 - **One board and one reading do not make a norm.** Almost every number was taken once. Use it as something to compare with, not as a pass/fail limit.
 - **The strongest data comes in pairs:** a sick board and a working one of the same kind, or two identical lines of the same port.
@@ -66,6 +66,7 @@ Only what we learned from real boards is here: the repairer measured, soldered a
 | Symptom | What was measured | What it turned out to be | What to take from it | Board, date, proof |
 |---|---|---|---|---|
 | no backlight | no numbers, visual inspection | the AP22850 backlight load switch was missing; with one fitted the backlight works | on a board that has been stripped for parts, first check that everything is there | Dell XPS 13 7390, second board, 28 Dec |
+| no backlight, the motherboard fuse is good | on the panel's own board: output to ground no short, 0 V when on; megaohms from the fuse to the diode and across the inductor | a cracked output capacitor was shorted, the panel fuse had blown, the inductor was open. Inductor from a donor, two capacitors: works | 0 V at the output without a short points to a break on the way or a missing input, before the driver chip: the input gets there by itself through the inductor and the diode. An open inductor can look perfect. Before fitting a new one, check the switch pin to ground | BOE NE156FHM-N4X panel, 1 Jan |
 | no picture, but the board starts | — | the picture appeared on battery: the power input was to blame | "no picture" does not have to mean the screen or the graphics | LA-L931P Rev 1A, 29 Dec |
 
 ### 2.6. EC and keyboard
@@ -154,7 +155,7 @@ Three starts in a row from the off state, adapter and battery connected, were ca
 - **Press on a pin.** The board came alive while an EC pin was held down: cold joint found (HP 15-ay). The board is powered, so press only with something that does not conduct, wood or plastic.
 - **The command or the one who obeys.** A rail is missing: first find out whether it was told to come up. On the HP 15-ay the enable input was driven from outside with the resistor in its line lifted; the rails came up and stayed, so the regulator was good. What it was driven with and with what limits the summary does not say, so do not treat this as a recipe.
 - **Reballing without a stencil.** The repairer formed the balls on a 50-ball BGA with 0.4 mm pitch with an iron from two sides, no paste. Several chips burnt, one of the later ones worked. It can be done, but have spares.
-- **Hot tweezers** for inductors and for flash chips without a pad underneath.
+- **Hot tweezers** for inductors and for flash chips without a pad underneath, and for putting capacitors in next to something that must not get hot, such as a ribbon glued to the glass of a panel.
 - **Finding the value of a missing part without a boardview.** List what your schematic has and the boardview of a related model does not. Among those parts look for a group near the spot. A reading settled it: the pair of 47 and 100 kΩ matched only one candidate (XPS 13 7390).
 - **Mark the point on a photo of the board.** Check the scale against packages next to it: 0201, 0402, SOT23-5. On the LA-L931P the error went from 0.79 down to 0.13 mm.
 - **Try new test gear on a healthy laptop first.** On our Type-C breakout board every label is off by one hole. Because of that two connectors were resoldered for nothing.
@@ -189,6 +190,7 @@ Three starts in a row from the off state, adapter and battery connected, were ca
 | What was suspected | What ruled it out | Board |
 |---|---|---|
 | short on the main rail | megaohms to ground at 3.2 V | X409JA |
+| the panel's backlight driver chip | 0 V at the output without a short pointed to a break before it; a new inductor, and the same chip lit the backlight | BOE NE156FHM-N4X |
 | dead charger chip | ACDET, supply and REGN in place; a new input MOSFET fixed everything | X409JA |
 | the 1.8 V rail, it reads 700 Ω | the laptop came alive and nobody touched that rail | X409JA |
 | dead standby regulator | enable driven from outside: the rails came up and stayed | HP 15-ay |
@@ -260,6 +262,7 @@ The three rows in bold are about the opposite mistake: **declaring a part innoce
 - **ThinkPad T14s Gen 2 (NM-D361 Rev 2.0):** flooded, will not take 20 V. No readings yet, cause unknown.
 - **Acer EX215-53G (Quanta ZAUI board):** a different type of power connector is still only planned.
 - **NM-C821:** memory size, whether the system loads, a memory test.
+- **BOE NE156FHM-N4X panel:** the values of the inductor and the capacitors; what the inductor died of; whether the last check was done in the laptop or on the test one.
 - **On no board at all** did we properly record the current before and after the button. It is the biggest hole in the table.
 
 ## 9. How to keep a table like this yourself
@@ -293,7 +296,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 
 ## 1. Что это за файл и насколько ему верить
 
-Здесь только то, что узнали от живых плат: мастер мерил, паял, включал, а агент записывал и сверял со схемой. Книг и чужих таблиц здесь нет. Период — с 14 октября по 31 декабря 2026 года.
+Здесь только то, что узнали от живых плат: мастер мерил, паял, включал, а агент записывал и сверял со схемой. Книг и чужих таблиц здесь нет. Период — с 14 октября 2026 по 1 января 2027 года.
 
 - **Одна плата и один замер — это не норма.** Почти каждое число снято один раз. Это пример, с чем сравнить, а не граница «годен — не годен».
 - **Самые крепкие сведения — пары:** больная плата и такая же живая, или две одинаковые линии одного порта.
@@ -350,6 +353,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 | Признак | Что намерили | Что оказалось | Что из этого взять | Плата, дата, чем подтверждено |
 |---|---|---|---|---|
 | нет подсветки | чисел нет, осмотр | на плате не было ключа питания подсветки AP22850; поставили — подсветка есть | у платы, с которой снимали детали, сначала проверить, всё ли на месте | Dell XPS 13 7390, вторая плата, 28.12 |
+| нет подсветки, предохранитель на материнской плате целый | на плате самой матрицы: выход на землю без замыкания, при включении 0 В; мегаомы от предохранителя до диода и на самом дросселе | треснутый выходной конденсатор был в замыкании, предохранитель матрицы сгорел, дроссель в обрыве. Дроссель с донора, два конденсатора: работает | 0 В на выходе без замыкания — сначала искать обрыв по дороге или пропавший вход, а уже потом думать на драйвер: вход попадает туда сам, через дроссель и диод. Оборванный дроссель бывает идеальным на вид. Перед новым прозвонить вывод ключа на землю | матрица BOE NE156FHM-N4X, 01.01 |
 | картинки нет, но плата стартует | — | картинка появилась при работе от батареи: дело было во входе питания | «нет картинки» ещё не значит «экран» или «видеоядро» | LA-L931P Rev 1A, 29.12 |
 
 ### 2.6. Мультиконтроллер и клавиатура
@@ -438,7 +442,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 - **Прижать вывод микросхемы.** Плата ожила, пока прижимали вывод EC, — непропай найден (HP 15-ay). Плата под напряжением, поэтому прижимать только тем, что не проводит ток: деревом или пластиком.
 - **Команда или исполнитель.** Нет питания — сначала узнать, пришла ли команда на включение. На HP 15-ay входу разрешения дали команду снаружи, подняв резистор в его цепи: питания появились и держались, значит, преобразователь исправен. Чем и с какими ограничениями подавали, в сводке не сказано, поэтому рецептом это не считать.
 - **Накатать шарики без трафарета.** BGA на 50 шариков с шагом 0,4 мм мастер накатал паяльником с двух сторон, без пасты. Часть микросхем сгорела, рабочей стала одна из следующих. Получается, но запас деталей нужен.
-- **Термопинцет** для дросселей и флешек без площадки на брюхе.
+- **Термопинцет** для дросселей и флешек без площадки на брюхе, а ещё чтобы поставить конденсаторы рядом с тем, что греть нельзя, например со шлейфом, приклеенным к стеклу матрицы.
 - **Найти номинал пропавшей детали без борды.** Выписать, что есть в схеме своей платы и чего нет на борде родственной. Среди этих деталей искать группу рядом с нужным местом. Решил замер: пара 47 и 100 кОм подошла только к одному варианту (XPS 13 7390).
 - **Точку показывать на фото платы.** Масштаб проверять по корпусам рядом: 0201, 0402, SOT23-5. На LA-L931P ошибка уменьшилась с 0,79 до 0,13 мм.
 - **Новую оснастку сначала на исправном ноутбуке.** У переходной платы Type-C все надписи сдвинуты на одну дырку. Из-за них зря перепаяли два разъёма.
@@ -473,6 +477,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 | Что подозревали | Чем отсекли | Плата |
 |---|---|---|
 | КЗ на силовой шине | мегаомы на землю при 3,2 В | X409JA |
+| драйвер подсветки на матрице | 0 В на выходе без замыкания указали на обрыв до него; с новым дросселем та же микросхема зажгла подсветку | BOE NE156FHM-N4X |
 | неисправен зарядник | ACDET, питание и REGN на месте; замена входного ключа всё вернула | X409JA |
 | виновата линия 1,8 В, на ней 700 Ом | ноутбук заработал, её не трогали | X409JA |
 | неисправен преобразователь дежурных | внешняя команда на включение: питания появились и держатся | HP 15-ay |
@@ -544,6 +549,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 - **ThinkPad T14s Gen 2 (NM-D361 Rev 2.0):** залита, не берёт 20 В. Замеров ещё нет, причина не известна.
 - **Acer EX215-53G (плата Quanta ZAUI):** разъём питания другого типа только собираются ставить.
 - **NM-C821:** объём памяти, загрузка системы и тест памяти.
+- **Матрица BOE NE156FHM-N4X:** номиналы дросселя и конденсаторов; отчего умер дроссель; где была последняя проверка, в самом ноутбуке или на том, что вместо тестера.
 - **Ни на одной плате** толком не записан ток до и после кнопки. Это самая заметная дыра в таблице.
 
 ## 9. Как вести такую таблицу у себя

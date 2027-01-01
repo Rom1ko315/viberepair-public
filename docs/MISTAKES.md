@@ -21,6 +21,7 @@ People usually do not show this. We decided it is the most useful page: if you w
 | "the connector is melted", from a photo | nothing, but it was embarrassing: it had been broken | from a photo, write what you see, not why it happened |
 | sent three points at once | the repairer no longer knew what to measure | one point |
 | asked what it had already been told | nerves | read the record first |
+| called a point "the metal end of the fuse", and the fuse has two | "write it more clearly", and one more round of messages | say which part and which end, say how to hold the board, attach a marked photo |
 
 ## What other models found before it was too late
 
@@ -63,6 +64,7 @@ Nearly all the expensive mistakes are alike: **a confident tone where there was 
 | «разъём оплавлен» по фото | ничего, но обидно: его сломали | по фото писать, что видно, а не отчего |
 | присылал по три точки сразу | мастер перестал понимать, что мерить | одна точка |
 | спрашивал то, что ему уже сказали | нервы | сначала перечитать запись |
+| назвал точку «металлический торец предохранителя», а торцов у него два | «пиши понятнее» и лишний круг переписки | назвать деталь и конец, сказать, как держать плату, приложить фото с меткой |
 
 ## Что нашли другие модели, пока не стало поздно
 

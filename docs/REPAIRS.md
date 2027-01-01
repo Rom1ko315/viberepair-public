@@ -5,11 +5,11 @@
 
 **🇬🇧 English** · [🇷🇺 Русский](#ru) · [← README](../README.md#en)
 
-Twenty records (the two XPS 13 boards count separately, the four HP boards share one). Fourteen solved, four in progress, two closed without a solution. "It works" always means that the repairer said so after checking the laptop itself. There are often no numbers after a repair: it came alive, thank goodness, and the hands are already on the next board. We write that down too.
+Twenty-one records (the two XPS 13 boards count separately, the four HP boards share one). Fifteen solved, four in progress, two closed without a solution. "It works" always means that the repairer said so after checking the laptop itself. There are often no numbers after a repair: it came alive, thank goodness, and the hands are already on the next board. We write that down too.
 
 Our six earliest cases happened before the shared folder existed. Most of them were restored from short summaries of old chats, so there are few details.
 
-**On this page:** [power](#does-not-switch-on) · [Type-C](#type-c-input) · [flooded and broken](#flooded-and-broken) · [firmware](#firmware-and-keyboards) · [improvised](#improvised-in-a-good-way) · [in progress](#not-finished-yet)
+**On this page:** [power](#does-not-switch-on) · [Type-C](#type-c-input) · [flooded and broken](#flooded-and-broken) · [screens](#screens) · [firmware](#firmware-and-keyboards) · [improvised](#improvised-in-a-good-way) · [in progress](#not-finished-yet)
 
 ---
 
@@ -105,6 +105,44 @@ The torn-off SSD connector and the power trace were only mentioned the next day:
 
 ---
 
+## Screens
+
+### BOE panel from a Dell: an inductor that looked perfect
+
+**1 January.** A Dell on an LA-L246P board, no backlight. The agent found the backlight fuse in the schematic, the repairer checked it, and it was fine. While the agent was walking through the motherboard, the repairer looked at the panel itself. On its own narrow circuit board a capacitor was cracked and shorted. The laptop had nothing to do with it.
+
+The capacitor came off, a new fuse went in. Still dark. An HP EliteBook 840 G3 stood in for a panel tester.
+
+There is no schematic for a board like this, at least we did not find one. No datasheet for its driver chip either, a Raydium RM23011. What we had was the lettering on the board and the way such circuits are usually built: input, fuse, inductor, diode, output capacitors, LED strip.
+
+![The backlight circuit on the panel's own board, with the parts labelled](images/panel_backlight_en.jpg)
+
+*The photo was taken after the cracked capacitor had been removed. Two places are empty, and we did not write down which one it came from. The fuse in the photo is already the new one.*
+
+Then one reading at a time:
+
+- **Output to ground:** no short there any more.
+- **Output with the panel on:** 0 volts. Even with a dead driver the input voltage should get there by itself, through the inductor and the diode. So the chip is not the first suspect. Either something on the way is broken, or the input voltage never arrives.
+- **Power off, from the fuse to the output:** open.
+- **From the fuse to the diode:** megaohms, and the fuse is good.
+- **Across the inductor:** megaohms. There it is.
+
+Before the new inductor went in, one more check: the driver's switch pin to ground. A short there could have burnt the new part as well. No short.
+
+The repairer about the inductor: "I would never in my life have thought of it, because from the outside it looks perfectly intact."
+
+The agent, by the way, had seen a crack: in the photo there is a slanting line across the inductor. The repairer has a good, working one with exactly the same line, and it looks more like a glint of light. The part is tiny, and the agent was looking at close-ups taken at 2x or 5x zoom, where a glint easily passes for a crack. So the inductor was found by the reading, and the "crack" was the agent's imagination.
+
+An inductor from a donor, and the backlight came on. Then two capacitors were soldered in with hot tweezers, right next to a ribbon that is glued to the glass. Now there are three.
+
+![Hot tweezers soldering capacitors next to the ribbon of the panel](images/panel_hot_tweezers.jpg)
+
+"The panel is ok, everything works."
+
+What we do not know: the values of the inductor and the capacitors, and whether the last check was done in the Dell or only on the HP. That the short killed the inductor is our guess, nobody proved it.
+
+---
+
 ## Firmware and keyboards
 
 ### ASUS X409JA in the wrong chassis: press R, get G
@@ -185,11 +223,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 [🇬🇧 English](#en) · **🇷🇺 Русский** · [← README](../README.md#ru)
 
-Двадцать записей: две платы XPS 13 посчитаны отдельно, четыре платы HP — одна запись. Четырнадцать решены, четыре в работе, две закрыты без решения. «Работает» везде означает, что так сказал мастер, проверив сам ноутбук. Чисел после ремонта часто нет: заработало — и слава богу, руки уже на следующей плате. Мы записываем и это.
+Двадцать одна запись: две платы XPS 13 посчитаны отдельно, четыре платы HP — одна запись. Пятнадцать решены, четыре в работе, две закрыты без решения. «Работает» везде означает, что так сказал мастер, проверив сам ноутбук. Чисел после ремонта часто нет: заработало — и слава богу, руки уже на следующей плате. Мы записываем и это.
 
 Шесть самых ранних случаев были до того, как появилась общая папка. Большая часть из них восстановлена по кратким сводкам старых чатов, поэтому подробностей мало.
 
-**На странице:** [питание](#не-включается) · [Type-C](#type-c) · [залитые и ломаные](#залитые-и-ломаные) · [прошивки](#прошивки-и-клавиатуры) · [колхоз](#колхоз-в-хорошем-смысле) · [в работе](#ещё-не-закончено)
+**На странице:** [питание](#не-включается) · [Type-C](#type-c) · [залитые и ломаные](#залитые-и-ломаные) · [экраны](#экраны) · [прошивки](#прошивки-и-клавиатуры) · [колхоз](#колхоз-в-хорошем-смысле) · [в работе](#ещё-не-закончено)
 
 ---
 
@@ -282,6 +320,44 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 «Запаялся и восстановил дорогу и площадку, разъёмы вайфай и м2 замерил, цнви работает». Потом Wi-Fi увидел сети. **Работает.**
 
 Про вырванный разъём SSD и силовую дорожку мастер обмолвился на следующий день: починил молча, дело обычное. Выломанные M.2 приходят почти постоянно.
+
+---
+
+## Экраны
+
+### Матрица BOE от Dell: дроссель, идеальный на вид
+
+**1 января.** Dell на плате LA-L246P, нет подсветки. Агент нашёл по схеме предохранитель подсветки, мастер проверил: целый. Пока агент шёл по материнской плате, мастер посмотрел на саму матрицу. На её собственной узкой плате треснул конденсатор, и он был в замыкании. Ноутбук ни при чём.
+
+Конденсатор снят, предохранитель поставлен новый. Темно. Тестером матриц служил HP EliteBook 840 G3.
+
+Схемы на такую плату нет, во всяком случае мы не нашли. На её драйвер, Raydium RM23011, нет и даташита. Были только надписи на плате и то, как такие цепи обычно устроены: вход, предохранитель, дроссель, диод, выходные конденсаторы, линейка светодиодов.
+
+![Цепь подсветки на плате самой матрицы, детали подписаны](images/panel_backlight.jpg)
+
+*Снято, когда треснутый конденсатор уже убрали. Пустых мест два, и на каком из них он стоял, мы не записали. Предохранитель на фото уже новый.*
+
+Дальше по одному замеру:
+
+- **Выход на землю:** замыкания там больше нет.
+- **Выход при включённой матрице:** 0 вольт. Даже с мёртвым драйвером входное напряжение пришло бы туда само, через дроссель и диод. Значит, первым подозревать надо не микросхему. Либо что-то оборвано по дороге, либо входное напряжение вообще не приходит.
+- **Без питания, от предохранителя до выхода:** обрыв.
+- **От предохранителя до диода:** мегаомы, а сам предохранитель целый.
+- **На самом дросселе:** мегаомы. Вот он.
+
+Перед новым дросселем — ещё одна проверка: вывод ключа драйвера на землю. Замыкание там могло сжечь и новую деталь. Замыкания нет.
+
+Мастер о дросселе: «Я бы никогда в жизни на этот дроссель не подумал, потому что внешне он выглядит идеально целым».
+
+Агент, кстати, разглядел на нём трещину: на фото через дроссель идёт косая линия. У мастера есть целый и рабочий, и на нём точно такая же линия, скорее отблеск света. Деталь крошечная, а агент смотрел на снимки вблизи, с зумом ×2 или ×5: там отблеск легко принять за трещину. Так что дроссель нашёл замер, а «трещину» агент придумал.
+
+Дроссель с донора — и подсветка появилась. Потом термопинцетом запаяны два конденсатора, рядом со шлейфом, который приклеен к стеклу. Теперь их три.
+
+![Термопинцет запаивает конденсаторы рядом со шлейфом матрицы](images/panel_hot_tweezers.jpg)
+
+«Матрица ок, все работает».
+
+Чего мы не знаем: номиналов дросселя и конденсаторов, и где была последняя проверка, в самом Dell или только на HP. Что дроссель сожгло именно замыкание — наша догадка, никто этого не доказал.
 
 ---
 
