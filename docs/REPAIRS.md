@@ -139,13 +139,13 @@ The repairer about the inductor: "On my own I would hardly have fixed it. I foun
 
 The agent, by the way, had seen a crack: in the photo there is a slanting line across the inductor. The repairer has a good, working one with exactly the same line, and it looks more like a glint of light. The part is tiny, and the agent was looking at close-ups taken at 2x or 5x zoom, where a glint easily passes for a crack. So the inductor was found by the reading, and the "crack" was the agent's imagination.
 
-An inductor from a donor, and the backlight came on. Then two capacitors were soldered in with hot tweezers, right next to a ribbon that is glued to the glass. Now there are three.
+An inductor from a donor, a panel of a different revision, and the backlight came on. Then two capacitors were soldered in with hot tweezers, right next to a ribbon that is glued to the glass. Now there are three.
 
 ![Hot tweezers soldering capacitors next to the ribbon of the panel](images/panel_hot_tweezers.webp)
 
-"The panel is ok, everything works."
+"The panel is ok, everything works." It was checked in the Dell too. **It works.**
 
-What we do not know: the values of the inductor and the capacitors, and whether the last check was done in the Dell or only on the HP. That the short killed the inductor is our guess, nobody proved it.
+What we do not know: the values of the inductor and the capacitors, and how warm the inductor gets in long use. That the short killed the inductor is our guess, nobody proved it.
 
 ---
 
@@ -363,13 +363,13 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Агент, кстати, разглядел на нём трещину: на фото через дроссель идёт косая линия. У мастера есть целый и рабочий, и на нём точно такая же линия, скорее отблеск света. Деталь крошечная, а агент смотрел на снимки вблизи, с зумом ×2 или ×5: там отблеск легко принять за трещину. Так что дроссель нашёл замер, а «трещину» агент придумал.
 
-Дроссель с донора — и подсветка появилась. Потом термопинцетом запаяны два конденсатора, рядом со шлейфом, который приклеен к стеклу. Теперь их три.
+Дроссель с донора, матрицы другой ревизии, — и подсветка появилась. Потом термопинцетом запаяны два конденсатора, рядом со шлейфом, который приклеен к стеклу. Теперь их три.
 
 ![Термопинцет запаивает конденсаторы рядом со шлейфом матрицы](images/panel_hot_tweezers.webp)
 
-«Матрица ок, все работает».
+«Матрица ок, все работает». Проверена и в самом Dell. **Работает.**
 
-Чего мы не знаем: номиналов дросселя и конденсаторов, и где была последняя проверка, в самом Dell или только на HP. Что дроссель сожгло именно замыкание — наша догадка, никто этого не доказал.
+Чего мы не знаем: номиналов дросселя и конденсаторов, и как дроссель греется при долгой работе. Что дроссель сожгло именно замыкание — наша догадка, никто этого не доказал.
 
 ---
 

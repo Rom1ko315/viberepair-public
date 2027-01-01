@@ -263,7 +263,7 @@ The three rows in bold are about the opposite mistake: **declaring a part innoce
 - **ThinkPad T14s Gen 2 (NM-D361 Rev 2.0):** flooded, will not take 20 V. No readings yet, cause unknown.
 - **Acer EX215-53G (Quanta ZAUI board):** a different type of power connector is still only planned.
 - **NM-C821:** memory size, whether the system loads, a memory test.
-- **BOE NE156FHM-N4X panel:** the values of the inductor and the capacitors; what the inductor died of; whether the last check was done in the laptop or on the test one.
+- **BOE NE156FHM-N4X panel:** the values of the inductor and the capacitors; what the inductor died of; how warm the new one gets in long use.
 - **On no board at all** did we properly record the current before and after the button. It is the biggest hole in the table.
 
 ## 9. How to keep a table like this yourself
@@ -551,7 +551,7 @@ date;device;board;point;net;state;mode;expected;expected_from;reading;board_cond
 - **ThinkPad T14s Gen 2 (NM-D361 Rev 2.0):** залита, не берёт 20 В. Замеров ещё нет, причина не известна.
 - **Acer EX215-53G (плата Quanta ZAUI):** разъём питания другого типа только собираются ставить.
 - **NM-C821:** объём памяти, загрузка системы и тест памяти.
-- **Матрица BOE NE156FHM-N4X:** номиналы дросселя и конденсаторов; отчего умер дроссель; где была последняя проверка, в самом ноутбуке или на том, что вместо тестера.
+- **Матрица BOE NE156FHM-N4X:** номиналы дросселя и конденсаторов; отчего умер дроссель; как новый греется при долгой работе.
 - **Ни на одной плате** толком не записан ток до и после кнопки. Это самая заметная дыра в таблице.
 
 ## 9. Как вести такую таблицу у себя
