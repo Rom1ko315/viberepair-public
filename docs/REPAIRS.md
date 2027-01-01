@@ -117,7 +117,7 @@ Then the system was cut in half. While the agent was still reading and searching
 
 The capacitor came off, a new fuse went in. Still dark. An HP EliteBook 840 G3 stood in for a panel tester.
 
-The repairer did not expect much from here on: "I thought that fixing the panel would be close to impossible, because there are usually no schematics for panel boards anywhere, and there are billions of revisions with different boards."
+The repairer did not believe the agent would be of any use here: "I thought that fixing the panel would be close to impossible, because there are usually no schematics for panel boards anywhere, and there are billions of revisions with different boards." The confidence that it could help where there is neither a schematic nor a board file was, in the repairer's words, "very low".
 
 And indeed we found no schematic, and no datasheet for the driver chip, a Raydium RM23011. What we had was the lettering on the board and the way such circuits are usually built: input, fuse, inductor, diode, output capacitors, LED strip.
 
@@ -135,7 +135,7 @@ Then one reading at a time:
 
 Before the new inductor went in, one more check: the driver's switch pin to ground. A short there could have burnt the new part as well. No short.
 
-The repairer about the inductor: "I would never in my life have thought of it, because from the outside it looks perfectly intact."
+The repairer about the inductor: "I would never in my life have thought of it, because from the outside it looks perfectly intact." And one more: "On my own I would hardly have fixed it. I found the capacitor and the fuse on the panel, but it would not have occurred to me to measure the inductor."
 
 The agent, by the way, had seen a crack: in the photo there is a slanting line across the inductor. The repairer has a good, working one with exactly the same line, and it looks more like a glint of light. The part is tiny, and the agent was looking at close-ups taken at 2x or 5x zoom, where a glint easily passes for a crack. So the inductor was found by the reading, and the "crack" was the agent's imagination.
 
@@ -341,7 +341,7 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Конденсатор снят, предохранитель поставлен новый. Темно. Тестером матриц служил HP EliteBook 840 G3.
 
-Мастер на многое уже не рассчитывал: «Я вообще думал, что починить матрицу будет около невозможным, потому что схем на платы матриц обычно нигде нет и там миллиарды ревизий, где разные платы».
+Мастер не верил, что агент тут чем-то поможет: «Я вообще думал, что починить матрицу будет около невозможным, потому что схем на платы матриц обычно нигде нет и там миллиарды ревизий, где разные платы». Уверенность, что он сможет помочь там, где нет ни схемы, ни чертежа платы, была, по словам мастера, «очень низкая».
 
 Схему мы и правда не нашли. Даташита на драйвер, Raydium RM23011, тоже. Были только надписи на плате и то, как такие цепи обычно устроены: вход, предохранитель, дроссель, диод, выходные конденсаторы, линейка светодиодов.
 
@@ -359,7 +359,7 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Перед новым дросселем — ещё одна проверка: вывод ключа драйвера на землю. Замыкание там могло сжечь и новую деталь. Замыкания нет.
 
-Мастер о дросселе: «Я бы никогда в жизни на этот дроссель не подумал, потому что внешне он выглядит идеально целым».
+Мастер о дросселе: «Я бы никогда в жизни на этот дроссель не подумал, потому что внешне он выглядит идеально целым». И ещё: «Сам я бы её вряд ли починил: конденсатор нашёл и предохранитель на матрице нашёл, но дроссель промерить не догадался бы».
 
 Агент, кстати, разглядел на нём трещину: на фото через дроссель идёт косая линия. У мастера есть целый и рабочий, и на нём точно такая же линия, скорее отблеск света. Деталь крошечная, а агент смотрел на снимки вблизи, с зумом ×2 или ×5: там отблеск легко принять за трещину. Так что дроссель нашёл замер, а «трещину» агент придумал.
 
