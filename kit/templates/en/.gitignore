@@ -1,0 +1,20 @@
+# heavy and private files stay out of the history: workshop.py backup keeps them
+*.bin
+*.BIN
+*.rom
+*.fd
+*.cap
+*.fz
+*.cad
+*.brd
+*.tvw
+*.bdv
+*.pcb
+*.nbv
+*.pdf
+*.zip
+*.rar
+*.7z
+data/library.tsv
+__pycache__/
+*.tmp

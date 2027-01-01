@@ -1,0 +1,20 @@
+# тяжёлое и личное в историю не идёт: его хранит workshop.py backup
+*.bin
+*.BIN
+*.rom
+*.fd
+*.cap
+*.fz
+*.cad
+*.brd
+*.tvw
+*.bdv
+*.pcb
+*.nbv
+*.pdf
+*.zip
+*.rar
+*.7z
+data/library.tsv
+__pycache__/
+*.tmp
