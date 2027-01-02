@@ -141,7 +141,9 @@ The agent, by the way, had seen a crack: in the photo there is a slanting line a
 
 An inductor from a donor, a panel of a different revision, and the backlight came on. Then two capacitors were soldered in with hot tweezers, right next to a ribbon that is glued to the glass. Now there are three.
 
-![Hot tweezers soldering capacitors next to the ribbon of the panel](images/panel_hot_tweezers.webp)
+![Hot tweezers soldering capacitors next to the ribbon of the panel, laptop keys behind them for scale](images/panel_hot_tweezers.webp)
+
+*The same place at its real scale. The red frame is roughly what the close-up above shows: the whole backlight circuit is hardly bigger than one key.*
 
 "The panel is ok, everything works." It was checked in the Dell too. **It works.**
 
@@ -365,7 +367,9 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Дроссель с донора, матрицы другой ревизии, — и подсветка появилась. Потом термопинцетом запаяны два конденсатора, рядом со шлейфом, который приклеен к стеклу. Теперь их три.
 
-![Термопинцет запаивает конденсаторы рядом со шлейфом матрицы](images/panel_hot_tweezers.webp)
+![Термопинцет запаивает конденсаторы рядом со шлейфом матрицы, за ними клавиши ноутбука для масштаба](images/panel_hot_tweezers.webp)
+
+*То же место в реальном масштабе. Красная рамка — примерно то, что на снимке вблизи выше: вся цепь подсветки чуть больше одной клавиши.*
 
 «Матрица ок, все работает». Проверена и в самом Dell. **Работает.**
 
