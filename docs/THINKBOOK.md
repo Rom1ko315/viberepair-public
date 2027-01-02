@@ -53,9 +53,21 @@ Why 3 volts: into nine ohms that is about a watt, enough to feel the heat, and l
 
 U24 was replaced together with its flash chip. The port supply became clean: 150 kilohms and rising. CC1 was still at 80 ohms.
 
+![The Type-C corner of a donor board in its laptop: a coin cell and power plugs next to it, U24, U16 and U18 framed](images/thinkbook_u24_scale.webp)
+
+*Where it is and how small it is. That laptop has gone back since, so this is a donor board, an LA-K051P, with the same circuit. For scale: the round black thing at the bottom left is a CR2032 coin cell, 20 mm across, and the opening of each USB-C socket on the left edge is a little over 8 mm wide.*
+
+![U24 close up, with the fuses of the two ports above it](images/thinkbook_u24.webp)
+
+*What is in the red frame. U24 has fifty balls underneath. At the left edge, on the same level, is U20: 3.0 by 3.0 mm according to its datasheet, and U24 is almost the same size.*
+
 ### 20:02. The wrong chip
 
 **The repairer found out that the chip removed earlier was not U16 but U18.** The same package, three by three millimetres, on the same side, placed almost like a mirror image. The difference: twenty pins against sixteen.
+
+![U16 and U18 side by side: five pins on each side against four](images/thinkbook_u16_u18.webp)
+
+*The twins, again on the donor board. Count the pins on one side: five on U16, four on U18.*
 
 By then the agent had already declared U16 innocent and was looking for a short inside the board. One continuity check would have been enough: does the point connect to the pad the part was taken from?
 
@@ -175,9 +187,21 @@ Gemini rated the difficulty 6 out of 10, Claude 7. For someone whose main job ha
 
 Заменили U24 вместе с её флешкой. Питание порта стало чистым: 150 кОм и растёт. CC1 по-прежнему 80 Ом.
 
+![Угол с Type-C на донорской плате в её ноутбуке: рядом батарейка-таблетка и штекеры питания, U24, U16 и U18 в рамках](images/thinkbook_u24_scale.webp)
+
+*Где она стоит и насколько мелкая. Того ноутбука уже нет, поэтому здесь донорская плата LA-K051P, узел на ней такой же. Для масштаба: чёрный кругляш слева внизу — батарейка CR2032, 20 мм в диаметре, а окошко каждого из двух гнёзд Type-C левее — чуть больше 8 мм.*
+
+![U24 вблизи, над ней предохранители двух портов](images/thinkbook_u24.webp)
+
+*То, что в красной рамке. Снизу у U24 пятьдесят шариков. На той же высоте у левого края — U20, по даташиту 3,0 на 3,0 мм, и U24 почти такая же.*
+
 ### 20:02. Не та микросхема
 
 **Мастер обнаружил, что снимал не U16, а U18.** Такой же корпус три на три миллиметра, на той же стороне, стоит почти зеркально. Отличие — двадцать выводов против шестнадцати.
+
+![U16 и U18 рядом: по пять выводов на сторону против четырёх](images/thinkbook_u16_u18.webp)
+
+*Те самые двойники, тоже на донорской плате. Посчитайте выводы на одной стороне: у U16 пять, у U18 четыре.*
 
 Агент к этому времени уже объявил U16 невиновной и искал замыкание внутри платы. Хватило бы одной прозвонки: звонится ли точка с площадкой, с которой сняли деталь?
 
