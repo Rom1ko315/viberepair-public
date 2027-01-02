@@ -55,6 +55,12 @@ The agent shows the point in two places at once: highlighted in the boardview pr
 
 The details, with the rules and the reasons: **[How a repair goes](docs/HOW_WE_WORK.md#en)**.
 
+## Try these repairs yourself
+
+**Not in the mood to risk a live 19-volt board?** Some of these repairs can be played at the Repair Bench of [IronOS](https://rom1ko315.github.io/zhelezo-os/en/#fix=chet), a retro operating system in the browser, by the same author. Server-tan names one point at a time, you hold the probe. The readings, the false trails and the agent's mistakes come from these notes; only the clients and the brands are made up. Nothing to install, nothing to burn.
+
+The repairs that are in the game carry a ▶ link straight to them in [the list](docs/REPAIRS.md#en). Do not confuse it with [the board simulator](https://github.com/Rom1ko315/interactive-laptop-board-simulator#en): there you get one board to break any way you like, here a real repair from beginning to end.
+
 ## What is here
 
 | | |
@@ -184,6 +190,12 @@ Licence: MIT, for our texts, photos and scripts. Model and brand names belong to
 *Dell XPS 13. Здесь вместо 5 вольт было 2,8: микросхема зарядника сама себе не делала питание.*
 
 Подробно, с правилами и причинами: **[Как идёт ремонт](docs/HOW_WE_WORK.md#ru)**.
+
+## Пройти эти ремонты самому
+
+**Не хочется рисковать живой платой под 19 вольтами?** Часть этих ремонтов можно пройти на Верстаке [ЖелезоOS](https://rom1ko315.github.io/zhelezo-os/#fix=chet), ретро-системы в браузере того же автора. Сервер-тян называет по одной точке, щуп держите вы. Замеры, ложные следы и ошибки агента взяты из этих записей, выдуманы только клиенты и марки. Ставить ничего не нужно, сжечь ничего не выйдет.
+
+У ремонтов, которые есть в игре, в [списке](docs/REPAIRS.md#ru) стоит ссылка ▶ прямо на них. Не путайте с [симулятором платы](https://github.com/Rom1ko315/interactive-laptop-board-simulator): там одна плата, которую можно ломать как угодно, а здесь настоящий ремонт от начала до конца.
 
 ## Что здесь лежит
 

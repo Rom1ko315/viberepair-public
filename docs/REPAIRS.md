@@ -15,7 +15,11 @@ Our six earliest cases happened before the shared folder existed. Most of them w
 
 ## Does not switch on
 
+<a id="case-vhod-en"></a><!-- vhod: this repair is in IronOS. Changed the facts here? Check js/wow/fix-vhod.js there -->
+
 ### ASUS X409JA: 3.2 volts instead of nineteen
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=vhod) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 **26 December.** 19 volts at the socket, 3.2 on the board. No short.
 
@@ -25,7 +29,11 @@ A working board of a similar model lay on the desk. There it was 25. That pair, 
 
 One of the two input transistors was shorted. The replacement came from a donor. **It works.** Which of the two it was, we did not write down, and now we will never know.
 
+<a id="case-chet-en"></a><!-- chet: this repair is in IronOS. Changed the facts here? Check js/wow/fix-chet.js there -->
+
 ### HP 15-ay: one sick out of four
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=chet) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 **November.** Four boards, none of them "switches on". The fan twitches and stops.
 
@@ -93,7 +101,11 @@ The repairer tried what was at hand. The ones from ThinkPads did not fit. The on
 
 The former donor **works**, Type-C included. The repairer called the result fantastic. What helped most was the drawing of a different but related board, and points marked on photos.
 
+<a id="case-otv-en"></a><!-- otv: this repair is in IronOS. Changed the facts here? Check js/wow/fix-otv.js there -->
+
 ### ThinkBook 15 G4: the screwdriver
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=otv) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 **29 December.** (The model comes from a catalogue, by the board code.) Somebody had gone over the board with a screwdriver. Deep scratches down to copper, the SSD connector torn off together with its standoff, a power trace next to it cut. The Wi-Fi connector is broken, and around it there are empty places: the supply chip and capacitors were knocked off.
 
@@ -107,7 +119,11 @@ The torn-off SSD connector and the power trace were only mentioned the next day:
 
 ## Screens
 
+<a id="case-panel-en"></a><!-- panel: this repair is in IronOS. Changed the facts here? Check js/wow/fix-panel.js there -->
+
 ### BOE panel from a Dell: an inductor that looked perfect
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=panel) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 **1 January.** A Dell on an LA-L246P board, no backlight. The repairer did a binary search in hardware.
 
@@ -153,7 +169,11 @@ What we do not know: the values of the inductor and the capacitors, and how warm
 
 ## Firmware and keyboards
 
+<a id="case-bukvy-en"></a><!-- bukvy: this repair is in IronOS. Changed the facts here? Check js/wow/fix-bukvy.js there -->
+
 ### ASUS X409JA in the wrong chassis: press R, get G
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=bukvy) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 **26 December.** The same board that had just been revived. It sits in the chassis of a fifteen-inch model with that model's keyboard. The connector fits, the letters do not.
 
@@ -207,7 +227,11 @@ SATA signal wires work in pairs. The insulated wires were twisted in pairs, the 
 
 ## Not finished yet
 
+<a id="case-mokro-en"></a><!-- mokro: this repair is in IronOS. Changed the facts here? Check js/wow/fix-mokro.js there -->
+
 ### ThinkPad T14s Gen 2: after a spill
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=mokro) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 It does not switch on and does not get up to 20 volts over Type-C. White and green corrosion in five places. The board went into alcohol, and the order of measurements is ready: first everything without power, and only when the board is clean, dry and free of shorts, 5 volts through the Type-C port with a current limit.
 
@@ -241,7 +265,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 ## Не включается
 
+<a id="case-vhod"></a><!-- vhod: this repair is in IronOS. Changed the facts here? Check js/wow/fix-vhod.js there -->
+
 ### ASUS X409JA: 3,2 вольта вместо девятнадцати
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=vhod) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 **26 декабря.** На разъёме 19 вольт, на плате 3,2. Замыкания нет.
 
@@ -251,7 +279,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Пробит один из двух входных транзисторов. Замена — с донора. **Работает.** Какой из двух, мы не записали, и теперь уже не узнаем.
 
+<a id="case-chet"></a><!-- chet: this repair is in IronOS. Changed the facts here? Check js/wow/fix-chet.js there -->
+
 ### HP 15-ay: одна больная из четырёх
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=chet) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 **Ноябрь.** Четыре платы, все «не включаются». Вентилятор дёрнется и встанет.
 
@@ -319,7 +351,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 Бывший донор **работает**, включая Type-C. Мастер назвал результат фантастическим. Больше всего помогли чертёж чужой, но похожей платы и точки на фото.
 
+<a id="case-otv"></a><!-- otv: this repair is in IronOS. Changed the facts here? Check js/wow/fix-otv.js there -->
+
 ### ThinkBook 15 G4: отвёртка
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=otv) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 **29 декабря.** (Модель взята из каталога по коду платы.) По плате прошлись отвёрткой. Глубокие царапины до меди, разъём SSD вырван вместе со стойкой, рядом перебита силовая дорожка. Разъём Wi-Fi сломан, возле него пустые места: микросхема питания и конденсаторы сбиты.
 
@@ -333,7 +369,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 ## Экраны
 
+<a id="case-panel"></a><!-- panel: this repair is in IronOS. Changed the facts here? Check js/wow/fix-panel.js there -->
+
 ### Матрица BOE от Dell: дроссель, идеальный на вид
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=panel) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 **1 января.** Dell на плате LA-L246P, нет подсветки. Мастер устроил хардварный бинарный поиск.
 
@@ -379,7 +419,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 ## Прошивки и клавиатуры
 
+<a id="case-bukvy"></a><!-- bukvy: this repair is in IronOS. Changed the facts here? Check js/wow/fix-bukvy.js there -->
+
 ### ASUS X409JA в чужом корпусе: нажимаешь R, печатает G
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=bukvy) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 **26 декабря.** Та же плата, которую только что оживили. Стоит в корпусе от пятнадцатидюймовой модели, и клавиатура оттуда же. Разъём подошёл, буквы нет.
 
@@ -433,7 +477,11 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 ## Ещё не закончено
 
+<a id="case-mokro"></a><!-- mokro: this repair is in IronOS. Changed the facts here? Check js/wow/fix-mokro.js there -->
+
 ### ThinkPad T14s Gen 2: после залития
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=mokro) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 Не включается, 20 вольт по Type-C не поднимает. Белый и зелёный налёт в пяти местах. Плату замочили в спирте, порядок замеров подготовлен: сначала всё без питания, и только когда плата чистая, сухая и без замыканий — 5 вольт через Type-C с ограничением тока.
 

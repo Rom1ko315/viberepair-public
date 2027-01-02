@@ -1,6 +1,8 @@
 <!-- Language: English first, Русский ниже -->
 <a id="en"></a>
 
+<a id="case-typec-en"></a><!-- typec: this repair is in IronOS. Changed the facts here? Check js/wow/fix-typec.js there -->
+
 # Four hours with a ThinkBook
 
 **🇬🇧 English** · [🇷🇺 Русский](#ru) · [← README](../README.md#en)
@@ -8,6 +10,8 @@
 **Lenovo ThinkBook 14 G4, board LA-L931P. 29 December 2026, from 18:26 to 22:31.** The most tangled of our Type-C repairs: two faults on one connector, a chip with a twin, a measuring board that lied, and an agent that waved away the right answer twice.
 
 The times come from the log of the conversation, the numbers from the repair record.
+
+▶ *[Do this repair yourself](https://rom1ko315.github.io/zhelezo-os/en/#fix=typec) on the Repair Bench of IronOS, in the browser. The readings are ours, the client is made up.*
 
 ## What came in
 
@@ -135,6 +139,8 @@ Gemini rated the difficulty 6 out of 10, Claude 7. For someone whose main job ha
 
 <a id="ru"></a>
 
+<a id="case-typec"></a><!-- typec: this repair is in IronOS. Changed the facts here? Check js/wow/fix-typec.js there -->
+
 # 🇷🇺 Четыре часа с ThinkBook
 
 [🇬🇧 English](#en) · **🇷🇺 Русский** · [← README](../README.md#ru)
@@ -142,6 +148,8 @@ Gemini rated the difficulty 6 out of 10, Claude 7. For someone whose main job ha
 **Lenovo ThinkBook 14 G4, плата LA-L931P. 29 декабря 2026 года, с 18:26 до 22:31.** Самый запутанный из наших ремонтов по входу Type-C: две поломки на одном разъёме, микросхема-двойник, врущая плата для замеров и агент, который два раза отмахнулся от правильного ответа.
 
 Время взято из записи разговора, числа — из записи ремонта.
+
+▶ *[Пройти этот ремонт самому](https://rom1ko315.github.io/zhelezo-os/#fix=typec) на Верстаке ЖелезоOS, в браузере. Замеры наши, клиент выдуман.*
 
 ## С чем пришёл
 
