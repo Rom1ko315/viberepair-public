@@ -87,7 +87,7 @@ The repairer tried what was at hand. The ones from ThinkPads did not fit. The on
 
 ![M.2 connector contacts labelled right on the photo of the board](images/xps13_m2_contacts_en.webp)
 
-*Red: essential. Green: power and ground. Orange: speed only. Grey: what we thought we could leave unrepaired on this particular board. Contact 69 is a note to ourselves too: it must not be shorted to ground, or the board takes the disk for a SATA one.*
+*Red: essential. Green: power and ground. Orange: speed only. Grey: what we thought we could leave unrepaired on this particular board. Contact 69 is a note to ourselves too: it must not be shorted to ground, or the board takes the disk for a SATA one. For scale: the contacts are half a millimetre apart, and the card that goes in here is 22 mm wide.*
 
 - **The last riddle.** The board sees a SATA disk but not an NVMe one. The contacts have continuity. A jumper wire to a clock contact helped. It looks as if the trace was cracked but not all the way: the multimeter "sees" it, the signal does not get through. Strictly speaking, all that is proven is that the jumper helped.
 
@@ -313,7 +313,7 @@ Memory soldered to a board can sometimes be switched off in the firmware, leavin
 
 ![Контакты разъёма M.2, подписанные прямо на фото платы](images/xps13_m2_contacts.webp)
 
-*Серым отмечено то, что решили не восстанавливать на этой плате. Контакт 69 на землю замыкать нельзя: плата примет диск за SATA.*
+*Серым отмечено то, что решили не восстанавливать на этой плате. Контакт 69 на землю замыкать нельзя: плата примет диск за SATA. Для масштаба: между соседними контактами полмиллиметра, а сама карта, которая сюда вставляется, шириной 22 мм.*
 
 - **Последняя загадка.** Диск SATA плата видит, NVMe нет. Контакты звонятся. Помогла перемычка на контакт тактовой частоты. Похоже, дорожка треснула не до конца: мультиметр её «видит», а сигнал не проходит. Строго говоря, доказано только, что помогла перемычка.
 

@@ -69,6 +69,10 @@ To avoid poking a probe into a live socket, the repairer has a small pass-throug
 
 **At 20:43 the repairer showed the same thing on a healthy laptop.**
 
+![The green board in a healthy laptop, with the repairer's hand and two probes next to it](images/thinkbook_green_board_hand.webp)
+
+*The same kind of check on the healthy one. The hand and the probes show how small that green board is.*
+
 The labels on the little board are shifted by one hole. Later we traced it along the copper. The connectors had been resoldered for nothing.
 
 Somewhere around here the repairer wrote that it was no longer clear what to measure and where. The agent had been sending three points at once. After that we went back to one.
@@ -186,6 +190,10 @@ Gemini rated the difficulty 6 out of 10, Claude 7. For someone whose main job ha
 Чтобы не лазить щупом в гнездо под напряжением, у мастера есть проходная платка с подписанными дырками. Новая, ещё ни разу не проверенная. По её надписям выходило, что CC1 не доходит до разъёма. Агент посоветовал пропаять, мастер перепаял разъёмы целиком. Потом по тем же надписям CC1 «зазвонилась» на питание, и агент торжественно назвал причину.
 
 **В 20:43 мастер показал то же самое на исправном ноутбуке.**
+
+![Зелёная плата в исправном ноутбуке, рядом рука мастера и два щупа](images/thinkbook_green_board_hand.webp)
+
+*Та же проверка на исправном. По руке и щупам видно, какая эта платка мелкая.*
 
 Надписи на платке сдвинуты на одну дырку. Потом мы проследили это по дорожкам. Разъёмы перепаяны зря.
 

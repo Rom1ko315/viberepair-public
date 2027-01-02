@@ -61,6 +61,10 @@ This is where we made the most mistakes, so the order is detailed.
 
 *ThinkPad T14s after a spill. The drawing is laid over the photo, so you can see which parts are under the corrosion.*
 
+![The same corner of the board next to a laptop power plug, the spot above is in the red frame](images/t14s_scale.webp)
+
+*The same spot at its real scale, next to an ordinary laptop power plug. Everything in the picture above fits into the red frame.*
+
 **If there is no board file for this board,** we take a related one. Large chips usually sit in the same places, small parts are a matter of luck. On an XPS 13 the agent twice confidently named a place from another board's drawing, and twice something else was there. Now we do not describe a place in words from someone else's drawing.
 
 ## Talking
@@ -176,6 +180,10 @@ Some of these bans are not only in the rules but also in a script that stops the
 ![Чертёж, наложенный на фото залитой платы](images/t14s_corrosion.webp)
 
 *ThinkPad T14s после залития. Чертёж наложен на фото, и видно, какие детали под налётом.*
+
+![Тот же угол платы рядом со штекером питания, участок с верхнего снимка в красной рамке](images/t14s_scale.webp)
+
+*То же место в реальном масштабе, рядом с обычным штекером питания ноутбука. Весь верхний снимок помещается в красную рамку.*
 
 **Если чертежа этой платы нет,** берём родственную. Микросхемы обычно стоят так же, а мелочь — как повезёт. На XPS 13 агент дважды уверенно назвал место по чужому чертежу, и дважды там было другое. Теперь место словами по чужому чертежу не называем.
 
